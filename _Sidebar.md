@@ -1,8 +1,8 @@
 # Design Rationale
-* [Home](./Design_Rationale/DR_home)
+* [Home](DR_home)
 
 # Product Biografie
-* [Jochem](jochem_home.md)
-* [Roy](jochem_home.md)
-* [Sjoerd](jochem_home.md)
-* [Thijs](jochem_home.md)
+* [Jochem](jochem_home)
+* [Roy](jochem_home)
+* [Sjoerd](jochem_home)
+* [Thijs](jochem_home)
