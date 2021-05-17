@@ -3,6 +3,7 @@
 
 # Product Biografie
 * [Jochem](jochem_home)
-* [Roy](jochem_home)
-* [Sjoerd](jochem_home)
-* [Thijs](jochem_home)
+* [Roy](roy_home)
+* [Sjoerd](sjoerd_home)
+* [Thijs](thijs_home)
+
