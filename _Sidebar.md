@@ -2,7 +2,7 @@
 * [Home](./Design_Rationale/DR_home)
 
 # Product Biografie
-* [Jochem](./Product_Biografie/Jochem/home)
-* [Roy](./Product_Biografie/Jochem/home)
-* [Sjoerd](./Product_Biografie/Jochem/home)
-* [Thijs](./Product_Biografie/Jochem/home)
+* [Jochem](jochem_home.md)
+* [Roy](jochem_home.md)
+* [Sjoerd](jochem_home.md)
+* [Thijs](jochem_home.md)
