@@ -1,6 +1,6 @@
 # Design Rationale
 
-- [Home](DR_home)
+- [Home](Design-Rationale)
 
 # Product Biografie
 
