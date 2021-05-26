@@ -53,7 +53,7 @@ Door middel van de MOSCOW methode geven wij onze “job stories” een bepaalde 
 - S - Als gebruiker wil ik spellen die ik leuk vindt makkelijk terug kunnen vinden.
 - S - Als gebruiker wil ik kunnen laten weten aan de maker van het spel wat ik er van vindt.
 - C - Als gebruiker wil ik weten wat andere docenten van het spel vinden
-- C -Als gebruiker wil ik ook gebruik kunnen maken van de spellen als ik geen internetverbinding heb
+- C - Als gebruiker wil ik ook gebruik kunnen maken van de spellen als ik geen internetverbinding heb
 - W - Als gebruiker wil ik meerdere spellen kunnen inplannen over verschillende lessen
 
 ### De eindgebruiker: ALO studenten die de spellen ontwikkelen
