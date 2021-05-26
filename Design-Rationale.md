@@ -1,5 +1,3 @@
-# Design Rationale
-
 Tijdens een trip naar het binnenland van Suriname hebben onze opdrachtgevers gymles gegeven op scholen. De “gewone” docenten functioneren hier ook als gymleraren. De docenten hebben weinig tot geen vakkennis op het gebied van bewegingsonderwijs en hebben weinig materiaal tot hun beschikking. Hierdoor zijn de lessen niet optimaal. Dit willen onze opdrachtgevers graag verbeteren met een (web)app waarop deze docenten spellen kunnen vinden om de gymles mee te geven. Deze lessen worden gemaakt door jullie en eventueel later door andere ALO studenten. Hierbij wordt rekening gehouden met het materiaal, groepen, leerlingenaantal en spelsoorten.
 
 ## Opdracht samengevat:
