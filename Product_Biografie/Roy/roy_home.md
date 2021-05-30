@@ -6,7 +6,11 @@ Deze pagina is voor de product biografie van het project JungleGym. In deze pagi
 - [Week 1](#week-1)
   - [Gesprek met ALO studenten (opdrachtgever)](#gesprek-met-alo-studenten-(opdrachtgever))
   - [Sprint 1 - Gym spellen filteren](#sprint-1-gym-spellen-filteren)
-
+    - [Maandag 17 mei](#maandag-17-mei)
+    - [Dinsdag 18 mei](#dinsdag-18-mei)
+    - [Woensdag 19 mei](#woensdag-19-mei)
+    - [Donderdag 20 mei](#donderdag-20-mei)
+    - [Vrijdag 21 mei](#vrijdag-21-mei)
 
 ## Week 1
 
@@ -42,11 +46,74 @@ De vragen die wij hadden opgeschreven waren erg algemeen. In de opdracht werd er
 
 #### Maandag 17 Mei
 
-Nadat wij het gesprek hadden afgerond zijn we met ze vieren in een call gaan zitten om voor ons zelf op te scrhijven wat er allemaal is gezegd. Toen we dit gedaan hadden heeft iedereen voor zichzelf een design brief geschreven die we later in de middag samen gingen voegen tot een geheel. Deze moest daarna worden opgestuurd naar de opdracht gevers met hierbij een uitnodiging voor een nieuwe meeting.
+Nadat wij het gesprek hadden afgerond zijn we met ze vieren in een call gaan zitten om voor ons zelf op te schrijven wat er allemaal is gezegd. Toen we dit gedaan hadden heeft iedereen voor zichzelf een design brief geschreven die we later in de middag samen hebben gevoegd tot een geheel. Deze moest daarna worden opgestuurd naar de opdracht gevers met hierbij een uitnodiging voor een nieuwe meeting.
+
+Tijdens het samenvoegen van onze debriefen hebben we nog goed gekeken naar onze **Job Stories**. Deze wilde we zo goed als klaar hebben, voordat we gingen beginnen met het maken van de applicatie. Hier hebben we een groot deel van de middag aangezeten en uiteindelijk de stories ook ingedeeld met de _MOSCOW_ methode. Ook hebben wij aangegeven welke taken er voor ons _out of scope_ waren. Deze taken zullen open blijven staan voor mensen die later verder gaan met deze applicatie. Hieronder valt het productie waardig maken van het inlog systeem en het maken van een _NativeApp_.
+
+Aan het einde van de middag hebben we als groep de **GitHub** opgezet. We hadden afgesproken dat we met een `development` en `main` branch gingen werken en dan wanneer er aan een nieuwe feature werdt gewerkt zal dit in een `feature/[feature-naam]` branch gedaan worden. Ook gingen we een externe API maken waaruit we de Gym spellen data konden halen. Dit wilde Thijs voornamelijk doen dus hij had hiervoor een branch aangemaakt.
+
+Toen we met alles klaar waren voor vandaag heb ik nog even de tutorial van Svelte erbij gepakt en hierin een aantal hoofdstukken gedaan. Dit vond ik zelf erg handig doordat ik eigenlijk nog niet zo heel veel met Frameworks heb gewerkt. Door deze tutorial weet ik nu de basics van Svelte en kan ik morgen gaan beginnen met coderen in ons project.
 
 
+#### Dinsdag 18 Mei
 
+Jochem had de algemene installatie gedaan van Svelte en ben dus in de ochtend begonnen om deze door te nemen. Ook hebben we met ze alle bepaalde code conventions afgesproken en deze verwerkt in de `eslint` en `prettier`. Op deze manier kunnen we een fijne werk omgeving creëren en blijft onze code netjes en leesbaar. 
 
+<details>
+ <summary>Prettier code conventions</summary>
+
+```
+{
+	"useTabs": true,
+	"singleQuote": true,
+	"trailingComma": "none",
+	"printWidth": 100
+}
+```
+</details>
+
+<details>
+ <summary>Eslint code conventions</summary>
+
+```
+module.exports = {
+	root: true,
+	parser: '@typescript-eslint/parser',
+	extends: ['eslint:recommended', 'plugin:@typescript-eslint/recommended', 'prettier'],
+	plugins: ['svelte3', '@typescript-eslint'],
+	ignorePatterns: ['*.cjs'],
+	overrides: [{ files: ['*.svelte'], processor: 'svelte3/svelte3' }],
+	settings: {
+		'svelte3/typescript': () => require('typescript')
+	},
+	parserOptions: {
+		sourceType: 'module',
+		ecmaVersion: 2019
+	},
+	env: {
+		browser: true,
+		es2017: true,
+		node: true
+	}
+};
+```
+</details>
+
+Thijs en Jochem wilde graag de **GitHub** omgeving zo practisch mogelijk opzetten. Hier hebben ze verschillende features toegevoegd die vanuit github kwamen. We maken gebruik van het `project` bord waar alle stories, taken en bugs op komen en daarnaast zijn er templates aangemaakt waardoor we `issues` / `pull requesten` op een consistente manier kunnen aanmaken. Ook zijn Thijs en Jochem bezig geweest met de CI van Github om hier bepaalde functionaliteiten aan toe te voegen om onze workflow nog beter te maken. Ze vertelde ook dat gaande het project verder komt er meer functionaliteiten bij gaan komen.
+
+<img width="1279" alt="Schermafbeelding 2021-05-30 om 10 47 00" src="https://user-images.githubusercontent.com/40355914/120098126-6dd3f680-c134-11eb-8ac0-c43a9294fb15.png">
+
+Ik heb mijzelf bezig gehouden met het designen van het `filter menu`. We hadden als team een algemeen design uitgekozen om hierop verder te itereren. Ik ben variaties gaan maken voor het filter menu om op deze manier wat meer mogelijkheden te krijgen hoe we het menu kunnen gaan maken. Toen ik klaar was hebben we dit als groep besproken en hebben we nog even na zitten praten wat we allemaal fijn vonden en heb ik een uiteindelijk design kunnen maken.
+
+<img width="1440" alt="Schermafbeelding 2021-05-30 om 11 04 21" src="https://user-images.githubusercontent.com/40355914/120098581-00759500-c137-11eb-93c2-c6483fdcc33b.png">
+
+Aan het einde van de middag ben ik dit design gaan maken in ons project. De basis van de overzichts pagina stond al dus kon ik mooi hierop verder werken. Dit heb ik vandaag voor een groot deel afgekregen, maar wilde alleen nog wat extra animaties toevoegen om de `user experience` wat fijner te maken.
+
+#### Woensdag 19 Mei
+
+#### Donderdag 20 Mei
+
+#### Vrijdag 21 Mei
 
 #### Dinsdag 18 Mei
 
