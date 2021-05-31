@@ -107,15 +107,53 @@ Ik heb mijzelf bezig gehouden met het designen van het `filter menu`. We hadden 
 
 <img width="1440" alt="Schermafbeelding 2021-05-30 om 11 04 21" src="https://user-images.githubusercontent.com/40355914/120098581-00759500-c137-11eb-93c2-c6483fdcc33b.png">
 
-Aan het einde van de middag ben ik dit design gaan maken in ons project. De basis van de overzichts pagina stond al dus kon ik mooi hierop verder werken. Dit heb ik vandaag voor een groot deel afgekregen, maar wilde alleen nog wat extra animaties toevoegen om de `user experience` wat fijner te maken.
+Aan het einde van de middag heb ik dit design gemaakt voor ons project. De basis van de overzichts pagina stond al dus kon ik mooi hierop verder werken. Dit heb ik vandaag voor een groot deel afgekregen, maar wilde alleen nog wat extra animaties toevoegen om de `user experience` wat fijner te maken.
+
+Toen ik klaar was met het design wilde ik dit gaan maken in Svelte. Natuurlijk had ik hier nog niet mee gewerkt dus dit ging in eerste instantie niet helemaal geweldig en moest even me weg vinden. Nadat ik nog wat documentatie had doorgelezen was ik begonnen met het filter menu. Hierin moest een dropdown komen met verschillende filter buttons. Wanneer er op deze filter buttons geklikt werd zou er een menu moeten openklappen. het begin van het filter menu staat er en morgen ga ik hiermee verder mee.
 
 #### Woensdag 19 Mei
 
+<img width="1419" alt="Schermafbeelding 2021-05-31 om 20 09 46" src="https://user-images.githubusercontent.com/40355914/120229228-f34aca00-c24c-11eb-9b93-aef3fca1a57f.png">
+
+Ik ben in de ochtend druk bezig geweest met het afmaken van het filter menu. Uiteindelijk was het filter menu af. Ik wilde de user experience nog verbeteren om een extra animatie toe te voegen. Het doel van dit onderdeel was het maken van een dropdown menu, dus ik wilde graag een dropdown animatie toevoegen. 
+
+Bij Svelte is er een speciale manier waarop je door middel van een `true|false` variabele kan bepalen wat voor class je op een element wilt hebben. In eerste instantie wilde ik het op de normale javascript manier doen, maar dit was achteraf helemaal niet nodig en kan het eigenlijk op een hele makkelijke manier. Je zet een `on:click` op de menu-dropdown en wanneer deze afgaat moet hij een functie runnen waar dit instaat `variabele = !variabele` op deze manier krijg je stelkens een `true` of `false` terug als je klikt. 
+
+Deze twee lijnen voeg je dan toe aan het element waar je de verschillende classes op wilt hebben:
+
+```
+class:dropdown-close={variabele}
+class:dropdown-open={!variabele}
+```
+
+Nadat ik de dropdown af had gemaakt ben ik samen met Sjoerd de filters gaan samen voegen met de dropdown. Als je namelijk op de filter knoppen klikt in mijn dropdown menu komt er dus een pop-up omhoog met hierin de filters die geselecteerd kunnen worden. Dit was een uiteindelijk een moeilijke klus en hebben we dus de rest van de middag aangezeten. Uiteindelijk was het ons niet gelukt en gaan we hier morgen verder mee.
+
 #### Donderdag 20 Mei
+
+Vandaag zijn Sjoerd en ik weer verder gegaan met het verbinden van onze twee onderdelen. Nadat we onze dagelijkse stand-up hadden gehad vertelde Jochem ons een manier waarop ons probleem verholpen kon worden. We waren bezig met het te kunnen openen en sluiten van de filters pop-up. Het openen was heel makkelijk, maar het daarna weer sluiten ging wat moeilijker. De oplossing was een bepaalde Svelte functionaliteit die we moesten gebruiken. Je noemt dit ook wel een `dispatch`. Hiermee konden we hem aanroepen in een andere Svelte file om op deze manier de close te activeren. 
+
+Uiteindelijk hebben we alles geprobeerd zo goed mogelijk te verdelen in aparte componenten. Hierbij kan je denken aan de buttons die hierin gebruikt werden, maar ook beide onderdelen waren een apart component dat aangeroepen werd in de `index` file. Wanneer we dit gedaan hadden gingen we de data van de filters dynamisch in proberen te laden met dummie data, zodat als Thijs de API af had hij deze alleen hiermee hoeft te connecten en dan hoeft die dat alleen een beetje om te schrijven.
+
+Aan het einde van de middag zijn we bezig gegaan met het onderzoeken hoe we de correcte query params kunnen mee geven wanneer we de filters selecteren. Hier zijn Sjoerd en ik aardig ver mee gekomen en wilde morgen ochtend het nog even gaan nakijken samen met Thijs om de link te leggen tussen de back-end en front-end.
+
+```
+let filterButtons = activeQueries;
+
+function submitForm() {
+	let queries = filterButtons.map((activeFilter) => [filterTitle, activeFilter]);
+
+	const searchParams = new URLSearchParams(queries);
+	goto(`/?${searchParams.toString()}`).then(() => closeFilter());
+}
+```
+
+Dit is de link die we hebben gebruikt om het stuk code te schrijven:
+
+[URLSearchParams](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams)
 
 #### Vrijdag 21 Mei
 
-#### Dinsdag 18 Mei
+
 
 ### Reflectie sprint 1
 
