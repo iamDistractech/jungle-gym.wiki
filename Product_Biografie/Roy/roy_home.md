@@ -11,6 +11,11 @@ Deze pagina is voor de product biografie van het project JungleGym. In deze pagi
     - [Woensdag 19 mei](#woensdag-19-mei)
     - [Donderdag 20 mei](#donderdag-20-mei)
     - [Vrijdag 21 mei](#vrijdag-21-mei)
+  - [Sprint 2 - Offline beschikbaar maken](#sprint-2-offline-beschikbaar-maken)
+    - [Dinsdag 25 mei](#maandag-17-mei)
+    - [Woensdag 26 mei](#dinsdag-18-mei)
+    - [Donderdag 27 mei](#woensdag-19-mei)
+    - [Vrijdag 28 mei](#donderdag-20-mei)
 
 ## Week 1
 
@@ -153,9 +158,32 @@ Dit is de link die we hebben gebruikt om het stuk code te schrijven:
 
 #### Vrijdag 21 Mei
 
+In de ochtend zijn we verder gegaan met de query params. Hier moesten we kijken of we hem konden linken met het `fetch` request dat werd gedaan op de homepagina. Thijs ging de afhandeling doen van de request, maar wij moesten hem er zien in te krijgen. Uiteindelijk hadden we alles werkend en konden we de filters gebruiken. Dit was een van de grootste features die we daadwerkelijk toegevoegd wilde hebben en om deze in de eerste week al af te hebben is een grote prestatie. We hadden wat ups en downs tijdens het maken van deze feature, maar dat is dan ook wel logisch als je voor het eerst met Svelte/Query params werkt.
 
+Als je met een grote groep werkt is consistentie een groot deel van de werkflow. Wanneer je code niet consistent is wordt het erg rommelig en kan je snel het overzicht verliezen. Iedereen werkt natuurlijk op een andere manier en heeft zijn eigen eigenschappen die hij wil mee nemen in het project. Regels voor consistentie hebben we met ze alle afgesproken, voordat we waren begonnen met het project. De standaard procedures worden mee genomen in de `ESlint` en `Prettier`. Hierbij moet je denken aan spaties/tabs, puntcomma of niet.. Maar je hebt ook regels waar je je als programmeur aan moet houden in een project zonder dat een externe extensie je helpt. Zoals het gebruiken van normale CSS selectoren waar dit kan inplaats van `classes` of `ID's`. Hier ben ik een groot deel van de middag mee bezig geweest om dit recht te trekken in ons project. 
+
+Zelf ben ik erg geinteresseerd in het maken van animaties met CSS. Hiervoor wilde ik dus een aantal animaties toevoegen in onze applicatie. Ik wil nog verder onderzoek doen over animaties wanneer je deze wel en niet kan gebruiken en hoe lang een perfecte animatie mag zijn in een design. Toch heb ik alvast een aantal animaties toegevoegd om de User Experience wat soepeler te laten verlopen. 
+
+Hier zie je de animaties die ik heb toegevoegd. Het gaat hier om de animaties van de filters. Je ziet dat hij een fade/slide-in & out heeft. Dit zit in Svelte zelf en heb even moeten uitzoeken hoe het precies werkt, maar daarna was het resultaat erg fijn en vet om te zien.
+
+<details>
+ <summary>Slide in/ out animaties && Dropdown animatie</summary>
+
+![Animations](https://im6.ezgif.com/tmp/ezgif-6-923bc1ee673b.gif)
+
+</details>
+
+Als laatst heb ik de dropdown animatie nog wat verbeterd. Hij was een beetje stijf en verliep niet heel soepel. Dit heb ik aangepast, zodat de ervaring met het dropdown filter menu wat makkelijker/mooier verloopt.
 
 ### Reflectie sprint 1
+
+In het algemeen is deze week erg goed gegaan. Ons doel was het maken van de filters en deze zo ver mogelijk afkrijgen om deze dan in de eerst volgende test sessie te laten zien. In eerste instantie vond ik het lastig om in een groot team te werken, maar achteraf was deze zorgen helemaal niet nodig. Het is fijn om met een team te werken die weten waarmee ze bezig zijn en op deze manier kan je alleen maar meer leren van elkaar.
+
+Toch vind ik dat ik mezelf nog wat meer moet laten horen tijdens het oppakken van stories/taken en algemene zaken. Hierin ga ik in de aankomende weken verbetering in boeken. Op het moment is er niet echt een leider aanwezig, maar zijn we vier developers met allemaal een eigen mening hoe bepaalde dingen horen te gaan. Toch kunnen we goed met elkaar overweg en wanneer we het niet eens zijn met elkaar praten we dit onderling uit en kiezen we dan de beste optie.
+
+Dus over het algemeen ben ik erg blij met wat we tot nu toe hebben neer kunnen zetten en ben ik erg trots op mezelf hoe goed ik Svelte heb kunnen oppakken. Natuurlijk weet ik nog niet alle features die gebruikt kunnen worden hierbij, maar ik vind dat ik goed gebruik maak van de kennis die ik heb opgedaan en dat we als team nu al een super tof project aan het opzetten zijn.
+
+De eerste test sessie komt er aan volgende week Dinsdag en ben erg benieuwd wat voor reacties we gaan krijgen op ons gemaakte deel. Voor mijn gevoel gaan we erg snel en ben ik benieuwd wat voor iteraties we moeten gaan doen op ons huidige design. Ook ben ik erg benieuwd naar hoeveel stories we uiteindelijk kunnen afkrijgen voor het einde van de meesterproef. 
 
 ## Sprint 2
 
