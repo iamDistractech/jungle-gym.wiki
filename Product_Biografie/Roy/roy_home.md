@@ -11,6 +11,7 @@ Deze pagina is voor de product biografie van het project JungleGym. In deze pagi
     - [Woensdag 19 mei](#woensdag-19-mei)
     - [Donderdag 20 mei](#donderdag-20-mei)
     - [Vrijdag 21 mei](#vrijdag-21-mei)
+  - [Reflectie week 1](#reflectie-week-1)
   - [Sprint 2 - Offline beschikbaar maken](#sprint-2-offline-beschikbaar-maken)
     - [Dinsdag 25 mei](#maandag-17-mei)
     - [Woensdag 26 mei](#dinsdag-18-mei)
@@ -181,13 +182,192 @@ In het algemeen is deze week erg goed gegaan. Ons doel was het maken van de filt
 
 Toch vind ik dat ik mezelf nog wat meer moet laten horen tijdens het oppakken van stories/taken en algemene zaken. Hierin ga ik in de aankomende weken verbetering in boeken. Op het moment is er niet echt een leider aanwezig, maar zijn we vier developers met allemaal een eigen mening hoe bepaalde dingen horen te gaan. Toch kunnen we goed met elkaar overweg en wanneer we het niet eens zijn met elkaar praten we dit onderling uit en kiezen we dan de beste optie.
 
-Dus over het algemeen ben ik erg blij met wat we tot nu toe hebben neer kunnen zetten en ben ik erg trots op mezelf hoe goed ik Svelte heb kunnen oppakken. Natuurlijk weet ik nog niet alle features die gebruikt kunnen worden hierbij, maar ik vind dat ik goed gebruik maak van de kennis die ik heb opgedaan en dat we als team nu al een super tof project aan het opzetten zijn.
+Dus over het algemeen ben ik erg blij met wat ik tot nu toe heb kunnen bereiken. Doordat ik nog nooit met het Svelte framework had gewerkt heb ik in eerste instantie veel documentatie moeten doorlezen. Toch vind ik zelf dat het daadwerkelijk uitproberen en programmeren mij beter afgaat dan alles proberen te snappen door documentatie. Op deze manier loop ik sneller tegen fouten aan en kan ik specifiek opzoeken wat ik nodig heb. Ik vind dat ik goed gebruik maak van de kennis die ik heb opgedaan en dat we als team nu al een super tof project aan het opzetten zijn.
 
 De eerste test sessie komt er aan volgende week Dinsdag en ben erg benieuwd wat voor reacties we gaan krijgen op ons gemaakte deel. Voor mijn gevoel gaan we erg snel en ben ik benieuwd wat voor iteraties we moeten gaan doen op ons huidige design. Ook ben ik erg benieuwd naar hoeveel stories we uiteindelijk kunnen afkrijgen voor het einde van de meesterproef. 
 
-## Sprint 2
+### Sprint 2 - offline beschikbaar maken
+
+#### Dinsdag 25 Mei
+
+Vandaag hebben wij onze eerste test met de opdracht gever. Hierin willen wij het filteren laten zien en het tot nu toe gemaakte design wat hierbij hoort. Voordat we deze meeting hadden hebben we nog een aantal kleine styling aanpassingen gedaan aan de overview pagina. Deze was niet helemaal meer in de goede staat zoals die op ons huidige design was. Toen ik dit terug had gezet kon hij naar onze `main` branch gemerged worden om op deze manier een live link te krijgen die we kunnen gebruiken in de meeting. Ook is er op het moment maar een filter beschikbaar, doordat er bij ons nog onduidelijkheden waren in de gym data die we hadden gekregen.
+
+Op sommige websites heb je een mooie overgang tussen pagina's, vooral detail paginas van bijvoorbeeld een product of een artikel. Ik had het er samen met Jochem over of dit mogelijk was in Svelte en dit ben ik dus gaan uitproberen en heb dit uiteindelijk voor elkaar gekregen. Je kan een fly in/out zetten op de volledige content om op deze manier de content naar de rechterkant te laten _vliegen_ en dan wanneer de `detail` pagina inlaad het van links laten invliegen. Op deze manier heb je een makkelijke/mooie flow van de overzichtspagina naar de detail pagina. Achteraf vond de rest van het team dit nog niet zo relevant en houden we dit in ons achterhoofd om het misschien in de laatste week nog toe te voegen.
+
+Voordat we de meeting hadden met onze opdracht gevers hebben we met ze alle nog even gekeken naar wat we precies wilde vragen. Om op deze manier zoveel mogelijk uit de test te krijgen. De vragen die we wilde stellen gingen voor groot en deels over de data die wij hebben gekregen van de opdracht gever. Deze data was op sommige vlakken een beetje inconsistent waardoor het lastig was om sommige opties te gebruiken als filter. Deze opties zullen met de test dan ook nog uit staan en zullen we later verwerken als we hier de antwoorden voor hebben.
+
+De vragen die gesteld waren zijn:
+
+**De app moet voornamelijk op mobiel te gebruiken zijn. Als jullie straks spellen gaan toevoegen. Gaat dit dan ook via mobiel of doen jullie het liever via de laptop?**
+
+> Notities: Dit gaan wij voornamelijk doen op de laptop.
+
+**Op welke manier moeten de groepen beschreven worden?**
+
+> Notities: De groepen mogen los geschreven worden. (op deze manier kunnen wij makkelijker filteren dan 1/2, 3/4)
+
+**Jullie vertelde dat jullie geen login wilde. Moet er een inlogscherm zijn waar je kunt klikken op doorgaan zonder account of moet je altijd door kunnen gaan en moet er een login knop zijn?**
+
+> Notities: Een kleine inlog knop moet al voldoende zijn. Ze vertellen ook over zo'n person icoon die altijd wordt gebruikt (Affordance)
+
+**Bij materialen zijn er ook aantallen van een bepaald material, kunnen wij deze achterwegen laten in het filteren en terug laten komen in de detail pagina?**
+
+> Notities: Dit vinden wij geen probleem en op deze manier kunnen ze gewoon de materialen selecteren die ze hebben en dan kunnen ze daarna bij het spel kijken hoeveel ze hiervan nodig hebben.
+
+Over het algemeen waren ze erg positief en waren ze verbaast in hoever we al waren gekomen binnen één week. Door deze test sessie hebben we erg veel iteratie material gekregen en kunnen we hier mooi mee verder gaan werken. Ook hebben we afgesproken met de opdracht gever dat voor volgende sprint we de `offline` pagina willen gaan maken. Op deze manier kunnen de spellen offline beschikbaar worden en wanneer er geen internet is in suriname en een vak docent heeft wel een spel opgeslagen kan de content hiervan gewoon bekeken worden. Dit is ook een van de hoofd functionaliteiten die gemaakt moeten worden en gaan we dus hard mee aan de slag.
+
+<details>
+<summary>Overige details vanuit de test sessie:</summary>
+
+- Betere feedback voor de checkboxes van het filter
+- Spelsoort knop is niet zichtbaar (alleen de tekst)
+  - Eerste pagina (‘hoofdpagina’).
+  - Uitgelichte, favorieten, nieuwe (suggesties) etc.
+- Gek algoritme maken die op basis van de interesses van de gebruiker de juiste spellen laat zien (jk)
+- Kleurcontrast is wel iets om op te letten. Met name door het licht dat erop komt. Jungle/groen is ook wel leuk. Wellicht dat je daar iets 
+  mee kunt doen.
+- Lijst met alle filters (met kruisje erachter) 
+- geen plaatjes in overzicht!
+- Alle groepen los (1, 2, 3 etc.)
+- Geen exacte match voor materialen
+- Meeste materialen zitten er wel in. De kans dat ze nog toevoegen is vrij klein, maar gaat wel gebeuren. Geen prio.
+- Menu maken
+
+</details>
+
+#### Woensdag 26 Mei
+
+In het begin van de ochtend ben ik begonnen met alle notities van ons test gesprek, te verwerken naar stories / taken in de issues lijst op github. Op deze manier kunnen ze worden opgepakt door een teamlid wanneer hij tijd heeft. Alle iteraties heb ik als taken opgeschreven en uit het test gesprek was ook naar voren gekomen dat ze een homepagina wilde hebben in vergelijking tot netflix. Waar je verschillende onderwerpen hebt en de gym spellen in een slide staan wat ook bij netflix wordt gebruikt.
+
+Toen Sjoerd online was gekomen zijn we samen begonnen aan de `service-worker`. Sjoerd had de begin opzet van de service worker al werkend gekregen en we konden alle files zo goed als cachen. Uiteindelijk was het ons doel om een spel apart te kunnen opslaan in de cache en hier zijn we vandaag mee verder gegaan.
+
+Install event && activate event:
+
+```
+self.addEventListener('install', (event) => {
+	event.waitUntil(
+		caches
+			.open(staticCacheName)
+			.then((cache) => cache.addAll(assets))
+			.then(self.skipWaiting())
+	);
+});
+
+self.addEventListener('activate', (event) => {
+	event.waitUntil(
+		caches.keys().then((keys) => {
+			return Promise.all(
+				keys.filter((key) => key !== staticCacheName).map((key) => caches.delete(key))
+			);
+		})
+	);
+});
+```
+
+Wat wij nu nog moesten doen was het `fetch` event werkend krijgen. Op deze manier konden we dynamische cache opslaan dus wanneer een gebruiker naar een pagina navigeerde die nog niet gecached was werd deze dan opgeslagen. Uiteindelijk hebben ik en Sjoerd de `fetch` nog aardig werkend gekregen en zag hij er zo uit:
+
+```
+self.addEventListener('fetch', (evt) => {
+	console.log('event', evt.request);
+
+	evt.respondWith(
+		caches.match(evt.request).then((cacheRes) => {
+			return (
+				cacheRes ||
+				fetch(evt.request).then((fetchRes) => {
+					return caches.open(dynamicCacheName).then((cache) => {
+						cache.put(evt.request.url, fetchRes.clone());
+						return fetchRes;
+					});
+				})
+			);
+		})
+	);
+});
+```
+
+Toen moesten we gaan kijken of we een `fall-back` pagina konden maken wanneer gebruikers bepaalde urls niet hadden gecached. Als dit dan gebeurde zouden ze een offline pagina moeten zien. Dit is ons uiteindelijk niet meer gelukt doordat het niet echt mogelijk was op deze manier en voor ons gevoel zat Svelte hier in de weg en werkte de `redirect` niet als een pagina niet in de cache stond. Hij kwam bij ons niet eens in de `.catch` terecht waardoor hij dit niet kon uitvoeren: `}).catch(() => caches.match('/offline'))`
+
+Morgen gaat Thijs ons hiermee verder helpen, omdat het toch wat moeilijker was dan we dachten. Gelukkig hebben wij de basis voor elkaar gekregen, maar wie weet kan Thijs ons daar in verder helpen.
+
+#### Donderdag 27 Mei
+
+Vandaag ben ik begonnen met het oppakken van het dynamisch maken van de filter titel. De titel krijgen we mee uit de API die we hebben gemaakt alleen is nog niet dynamisch aangegeven in de filter opties. Nadat ik deze had aangepast en ik gaan kijken om reusable button componenten te maken. Hierbij waren dan voornamelijk een `submit` en `cancel` button nodig. Nadat ik deze componenten had gemaakt heb ik ze meteen gebruikt in de filter options pop-up, zodat we zoveel mogelijk gebruik maken van aparte componenten. Ook leer je hierdoor echt goed werken in componenten, ook al moet ik wel zeggen dat ik het soms nog lastig vind wanneer je nou iets in een component moet zetten of niet. Iedereen in ons groepje heeft daar een andere mening over, maar doordat we natuurlijk in een framework werken en dit een van de grote voordelen is moet je hier wel zo goed mogelijk gebruik van maken.
+
+Aan het begin van de middag zijn Thijs en ik samen verder gegaan met het offline gedeelte van de applicatie. We hadden uiteindelijk besloten om geen `fall-back` pagina te maken maar een component die de gebruiker te zien krijgt wanneer hij offline is. Als de gebruiker offline is wordt er een bericht op de homepagina weergeven met hierop een dynamische message. Het offline component heb ik voor deze situatie gemaakt en ziet er als volgt uit:
+
+![Schermafbeelding 2021-06-04 om 14 40 01](https://user-images.githubusercontent.com/40355914/120802491-c34c4100-c542-11eb-877c-43d8de39efd7.png)
+
+Het wordt dus een standaard kaart die boven aan de lijst wordt neergezet en hierbij opvolgend komen alle offline beschikbare spellen. Het is ons namelijk ook gelukt om de games te kunnen cachen via een klik op de `spel opslaan` knop. Hier zitten hier en daar nog wel wat bugs in, maar we hebben aardige progressie geboekt hierin.
+
+![Schermafbeelding 2021-06-04 om 14 40 42](https://user-images.githubusercontent.com/40355914/120802652-fa225700-c542-11eb-8fad-b31c8f0c1c53.png)
+
+Morgen gaan we verder kijken of we hem daadwerkelijk zichtbaar kunnen krijgen op de homepagina. Dus wanneer de gebruiker offline is zal hij het offline component zien en de opgeslagen games om op deze manier de spellen offline te kunnen bekijken.
+
+#### Vrijdag 28 Mei
+
+Vanuit onze eerste test sessie snapte de opdracht gevers niet precies hoe het filteren werkte. Ze wisten niet dat ze meerdere opties konden selecteren en dachten dat ze de opties ook weer uit moesten zetten als ze andere wilde selecteren. Dit is een checkboxen systeem dus er kunnen meerdere filters tegelijk geselecteerd worden. Ik ben dus in de ochtend bezig geweest om een verbeterde versie te maken en de checkboxen terug te laten komen in dit design. Dit heb ik uiteindelijk toegevoegd en uiteindelijk nog visueler gemaakt door een animatie toe te voegen. Ook heb ik ze in dezelfde style gemaakt als de filters, zodat ze netjes overeen komen en weten de gebruikers dat het bij elkaar hoort.
+
+In de middag heb ik met Thijs gezeten aan het laatste stukje wat we af moesten krijgen voor het offline gedeelte. Dus hier hebben wij samen de rest van de middag aan zitten werken om het zo ver mogelijk af te krijgen. Uiteindelijk was het ons gelukt om de games zichtbaar te krijgen onder het offline component in de overzichtspagina. Thijs vertelde dat er nog een aantal dingen gedaan moesten worden en wilde dit in het weekend nog eventjes doen.
+
+![Schermafbeelding 2021-06-04 om 14 35 30](https://user-images.githubusercontent.com/40355914/120801984-2ee1de80-c542-11eb-9479-f69f10a361a3.png)
+
+### Reflectie week 2
+
+In week twee zijn we erg druk bezig geweest met de iteraties die we hebben moeten toepassen op het design. De grootste taak deze week was de offline beschikbaarheid. Dit duurde in eerste instantie langer dan we eigenlijk hadden verwacht, want we wilde eigenlijk ook nog het inlog systeem afkrijgen deze week. Dit is uiteindelijk niet gelukt en we hebben ons volledig moeten focussen op het itereren en maken van de offline functionaliteit. Nu we de offline functionaliteit er zo goed als in hebben zitten moeten we gaan kijken wat de volgende stappen gaan zijn voor ons proces.
+
+Het was een tijd geleden dat ik met een `service-worker` en `manifest` had gewerkt. Dit was zeker de eerste dag eventjes wennen, maar doordat ik samen met Sjoerd hier aan kon werken ging het wel een stuk makkelijker. We konden elkaar hier goed op aanvullen en op deze manier kwamen we achter de verschillende functionaliteiten die we moesten toevoegen. Ook heb ik een stuk samengewerkt met Thijs en is Sjoerd toen bezig gegaan met de nieuwe homepagina die gemaakt moest worden. Thijs heeft wat meer met een `service-worker` gedaan en hij probeerde alles zo goed mogelijk uit te leggen aan me wat hij aan het doen was en ik kon hem hier en daar ook zeer zeker helpen, met bijvoorbeeld het reusable offline component maken en deze linken met de service-worker. Er kwam best veel complexe code bij kijken en vond het soms aardig lastig om alles mee te krijgen. Toch heb ik er veel van geleerd en ben ik er nu achter gekomen dat je bepaalde functionaliteiten vanuit een service-worker niet perse in de `service-worker` file hoeft te zetten, maar dit ook gewoon in een Svelte file kan stoppen. Op deze manier hebben we dus kunnen regelen dat we een url konden cachen van een spel pagina en Thijs heeft nog in het weekend gekeken na hoe hij een offline tag kon mee geven aan de API dat we ze dan op deze manier dynamisch konden inladen.
+
+Ook al vind ik het designen/maken van de front-end een stuk leuker dit soort functionaliteiten waar ik nog niet zoveel kennis over heb spreken mijzelf ook erg veel aan. Soms vind ik het nog wel steeds lastig dat we in een team werken en dat je bepaalde delen van het project uit handen moet geven. Dit is volkomen logisch, want je kan niet alles in je eentje doen als je in een groep werkt. Dit zijn bepaalde punten waar ik nog aan moet werken en me minder aan moet gaan ergeren.
 
 ## Sprint 3
+
+#### Maandag 21 Mei
+
+Vanochtend vroeg ben ik begonnen met het maken van de offline button. Het toevoegen van een spel pagina aan de cache hadden we vorige week al gemaakt dus nu moesten we alleen nog het gedeelte maken dat je het spel weer uit de cache kan verwijderen. Als eerst open je de `gamecache` en daarna verwijder je de cache die gelinkt is met de pagina waarop je bent. Wanneer de gebruiker dus een keer op de `opslaan` knop heeft gedrukt veranderd de state, zodat de gebruiker hem daarna kan verwijderen. De `on:click` krijgt de `deleteCache` functie mee en de tekst is ook veranderd. Wanneer de gebruiker er dus voor de tweede keer op klikt zal de pagina waarop hij zich bevind weer uit de cache worden verwijderd. Ook wordt de offline state naar `false` gezet. Op deze manier is hij niet meer zichtbaar in de overzichtspagina als de gebruiker offline is en zal de tag ook verwijderd worden van de `gameCard`
+
+```
+function deleteCache() {
+	return Promise.all([
+		caches.open('gamesCache').then((cache) => cache.delete(`/spellen/${gameSlug}.json`)),
+		caches.open('gamesCacheSSR').then((cache) => cache.delete(`/spellen/${gameSlug}`))
+	]).then(() => (game.offline = false));
+}
+```
+
+Ik had Thijs om wat hulp gevraagd om mee te kijken naar een probleem wat ik had. Ik kon de cache wel verwijderen, maar dit onthoude die niet als ik naar een andere pagina ging. Hiervoor moest ik dus een klein stukje code toevoegen aan de `delete` & `add` van de cache. De `game.offline` moest ik naar false of true zetten wanneer de gebruiker op de knop drukte.
+
+Daarna zijn we met de hele groep de test in gegaan. We hadden niet een visueel prototype wat de opdracht gevers konden testen zoals we dit vorige week hadden. Dus wij hadden ons scherm gedeelt deze test en hadden de offline functionaliteit uitgelegd en laten zien en daarna hebben we de gemaakte designs besproken. Ook was de helft van hun groep niet aanwezig waardoor we niet volledig goed hebben kunnen testen. Zelf vind ik dat de twee test personen die niet aanwezig waren de fijnste feedback geven en het meeste praten van de vier. Hierdoor hebben we dus voornamelijk gehoord dat alles goed was en echt minimale iteraties gehoord. Ik vond het zelf natuurlijk wel jammer dat we niet een daadwerkelijke demo hadden om te laten zien, maar daarnaast hebben we wel een hele grote functionaliteit kunnen fixen die ze heel graag in de applicatie wilden hebben.
+
+<details>
+<summary>Overige notities vanuit het test gesprek</summary>
+
+- `Voeg toe knop` als laatste card in de rij op e homepagina ( weten niet of dit daadwerkelijk nodig is
+- Als gebruiker wil ik laten weten aan de maker hoe ik het spel vond (Ranking/reactie komt later)
+- terug kunnen vinden van spellen (favorieten pagina)
+
+- Vakdocenten zullen er niet veel verstand van hebben hoe ze een reactie kunnen plaatsen(Weinig kennis)
+
+- Twijfelt over de verwijder knop dus liefst op een andere pagina. (Bang dat die aangeklikt gaat worden)
+
+- edit velden vinden ze logisch en overzicht.
+- wordt ingevuld door mensen die er wat van snappen.
+
+</details>
+
+In de middag ben ik bezig gegaan met het uitzoeken van de spam bug. Wanneer je meerdere keren op een spel kaart klikt wordt de URL gedupliceerd en wordt dit in url gezet. Op deze manier kom je altijd uit op een 404 pagina, omdat er geen pagina bestaat die er zo uitziet: `localhost:3000/spellen/spellen/spellen/kat-en-muis`. na een tijdje zoeken heb ik het kunnen fixen door de `href` url absoluut te maken door een `/` aan de voorkant van de url toe te voegen. Nu kan je niet meer spam klikken op het gameCard component.
+
+Daarna ben ik bezig gegaan met het design van de like knop.
+
+#### Dinsdag 21 Mei
+
+#### Woensdag 22 Mei
+
+#### Donderdag 23 Mei
+
+#### Vrijdag 24 Mei
+
+### Reflectie week 2
 
 ## Sprint 4
 
