@@ -52,7 +52,7 @@ De vragen die wij hadden opgeschreven waren erg algemeen. In de opdracht werd er
 
 #### Maandag 17 Mei
 
-Nadat wij het gesprek hadden afgerond zijn we met ze vieren in een call gaan zitten om voor ons zelf op te schrijven wat er allemaal is gezegd. Toen we dit gedaan hadden heeft iedereen voor zichzelf een design brief geschreven die we later in de middag samen hebben gevoegd tot een geheel. Deze moest daarna worden opgestuurd naar de opdracht gevers met hierbij een uitnodiging voor een nieuwe meeting.
+Nadat wij het gesprek hadden afgerond zijn we met ze vieren in een call gaan zitten om voor ons zelf op te schrijven wat er allemaal is gezegd. Toen we dit gedaan hadden heeft iedereen voor zichzelf een design brief geschreven die we later in de middag samen hebben gevoegd tot een geheel. Deze moest daarna worden opgestuurd naar de opdrachtgevers met hierbij een uitnodiging voor een nieuwe meeting.
 
 Tijdens het samenvoegen van onze debriefen hebben we nog goed gekeken naar onze **Job Stories**. Deze wilde we zo goed als klaar hebben, voordat we gingen beginnen met het maken van de applicatie. Hier hebben we een groot deel van de middag aangezeten en uiteindelijk de stories ook ingedeeld met de _MOSCOW_ methode. Ook hebben wij aangegeven welke taken er voor ons _out of scope_ waren. Deze taken zullen open blijven staan voor mensen die later verder gaan met deze applicatie. Hieronder valt het productie waardig maken van het inlog systeem en het maken van een _NativeApp_.
 
@@ -190,11 +190,11 @@ De eerste test sessie komt er aan volgende week Dinsdag en ben erg benieuwd wat 
 
 #### Dinsdag 25 Mei
 
-Vandaag hebben wij onze eerste test met de opdracht gever. Hierin willen wij het filteren laten zien en het tot nu toe gemaakte design wat hierbij hoort. Voordat we deze meeting hadden hebben we nog een aantal kleine styling aanpassingen gedaan aan de overview pagina. Deze was niet helemaal meer in de goede staat zoals die op ons huidige design was. Toen ik dit terug had gezet kon hij naar onze `main` branch gemerged worden om op deze manier een live link te krijgen die we kunnen gebruiken in de meeting. Ook is er op het moment maar een filter beschikbaar, doordat er bij ons nog onduidelijkheden waren in de gym data die we hadden gekregen.
+Vandaag hebben wij onze eerste test met de opdrachtgever. Hierin willen wij het filteren laten zien en het tot nu toe gemaakte design wat hierbij hoort. Voordat we deze meeting hadden hebben we nog een aantal kleine styling aanpassingen gedaan aan de overview pagina. Deze was niet helemaal meer in de goede staat zoals die op ons huidige design was. Toen ik dit terug had gezet kon hij naar onze `main` branch gemerged worden om op deze manier een live link te krijgen die we kunnen gebruiken in de meeting. Ook is er op het moment maar een filter beschikbaar, doordat er bij ons nog onduidelijkheden waren in de gym data die we hadden gekregen.
 
 Op sommige websites heb je een mooie overgang tussen pagina's, vooral detail paginas van bijvoorbeeld een product of een artikel. Ik had het er samen met Jochem over of dit mogelijk was in Svelte en dit ben ik dus gaan uitproberen en heb dit uiteindelijk voor elkaar gekregen. Je kan een fly in/out zetten op de volledige content om op deze manier de content naar de rechterkant te laten _vliegen_ en dan wanneer de `detail` pagina inlaad het van links laten invliegen. Op deze manier heb je een makkelijke/mooie flow van de overzichtspagina naar de detail pagina. Achteraf vond de rest van het team dit nog niet zo relevant en houden we dit in ons achterhoofd om het misschien in de laatste week nog toe te voegen.
 
-Voordat we de meeting hadden met onze opdracht gevers hebben we met ze alle nog even gekeken naar wat we precies wilde vragen. Om op deze manier zoveel mogelijk uit de test te krijgen. De vragen die we wilde stellen gingen voor groot en deels over de data die wij hebben gekregen van de opdracht gever. Deze data was op sommige vlakken een beetje inconsistent waardoor het lastig was om sommige opties te gebruiken als filter. Deze opties zullen met de test dan ook nog uit staan en zullen we later verwerken als we hier de antwoorden voor hebben.
+Voordat we de meeting hadden met onze opdrachtgevers hebben we met ze alle nog even gekeken naar wat we precies wilde vragen. Om op deze manier zoveel mogelijk uit de test te krijgen. De vragen die we wilde stellen gingen voor groot en deels over de data die wij hebben gekregen van de opdrachtgever. Deze data was op sommige vlakken een beetje inconsistent waardoor het lastig was om sommige opties te gebruiken als filter. Deze opties zullen met de test dan ook nog uit staan en zullen we later verwerken als we hier de antwoorden voor hebben.
 
 De vragen die gesteld waren zijn:
 
@@ -214,7 +214,7 @@ De vragen die gesteld waren zijn:
 
 > Notities: Dit vinden wij geen probleem en op deze manier kunnen ze gewoon de materialen selecteren die ze hebben en dan kunnen ze daarna bij het spel kijken hoeveel ze hiervan nodig hebben.
 
-Over het algemeen waren ze erg positief en waren ze verbaast in hoever we al waren gekomen binnen één week. Door deze test sessie hebben we erg veel iteratie material gekregen en kunnen we hier mooi mee verder gaan werken. Ook hebben we afgesproken met de opdracht gever dat voor volgende sprint we de `offline` pagina willen gaan maken. Op deze manier kunnen de spellen offline beschikbaar worden en wanneer er geen internet is in suriname en een vak docent heeft wel een spel opgeslagen kan de content hiervan gewoon bekeken worden. Dit is ook een van de hoofd functionaliteiten die gemaakt moeten worden en gaan we dus hard mee aan de slag.
+Over het algemeen waren ze erg positief en waren ze verbaast in hoever we al waren gekomen binnen één week. Door deze test sessie hebben we erg veel iteratie material gekregen en kunnen we hier mooi mee verder gaan werken. Ook hebben we afgesproken met de opdrachtgever dat voor volgende sprint we de `offline` pagina willen gaan maken. Op deze manier kunnen de spellen offline beschikbaar worden en wanneer er geen internet is in suriname en een vak docent heeft wel een spel opgeslagen kan de content hiervan gewoon bekeken worden. Dit is ook een van de hoofd functionaliteiten die gemaakt moeten worden en gaan we dus hard mee aan de slag.
 
 <details>
 <summary>Overige details vanuit de test sessie:</summary>
@@ -306,7 +306,7 @@ Morgen gaan we verder kijken of we hem daadwerkelijk zichtbaar kunnen krijgen op
 
 #### Vrijdag 28 Mei
 
-Vanuit onze eerste test sessie snapte de opdracht gevers niet precies hoe het filteren werkte. Ze wisten niet dat ze meerdere opties konden selecteren en dachten dat ze de opties ook weer uit moesten zetten als ze andere wilde selecteren. Dit is een checkboxen systeem dus er kunnen meerdere filters tegelijk geselecteerd worden. Ik ben dus in de ochtend bezig geweest om een verbeterde versie te maken en de checkboxen terug te laten komen in dit design. Dit heb ik uiteindelijk toegevoegd en uiteindelijk nog visueler gemaakt door een animatie toe te voegen. Ook heb ik ze in dezelfde style gemaakt als de filters, zodat ze netjes overeen komen en weten de gebruikers dat het bij elkaar hoort.
+Vanuit onze eerste test sessie snapte de opdrachtgevers niet precies hoe het filteren werkte. Ze wisten niet dat ze meerdere opties konden selecteren en dachten dat ze de opties ook weer uit moesten zetten als ze andere wilde selecteren. Dit is een checkboxen systeem dus er kunnen meerdere filters tegelijk geselecteerd worden. Ik ben dus in de ochtend bezig geweest om een verbeterde versie te maken en de checkboxen terug te laten komen in dit design. Dit heb ik uiteindelijk toegevoegd en uiteindelijk nog visueler gemaakt door een animatie toe te voegen. Ook heb ik ze in dezelfde style gemaakt als de filters, zodat ze netjes overeen komen en weten de gebruikers dat het bij elkaar hoort.
 
 In de middag heb ik met Thijs gezeten aan het laatste stukje wat we af moesten krijgen voor het offline gedeelte. Dus hier hebben wij samen de rest van de middag aan zitten werken om het zo ver mogelijk af te krijgen. Uiteindelijk was het ons gelukt om de games zichtbaar te krijgen onder het offline component in de overzichtspagina. Thijs vertelde dat er nog een aantal dingen gedaan moesten worden en wilde dit in het weekend nog eventjes doen.
 
@@ -322,7 +322,7 @@ Ook al vind ik het designen/maken van de front-end een stuk leuker dit soort fun
 
 ## Sprint 3
 
-#### Maandag 21 Mei
+#### Maandag 31 Mei
 
 Vanochtend vroeg ben ik begonnen met het maken van de offline button. Het toevoegen van een spel pagina aan de cache hadden we vorige week al gemaakt dus nu moesten we alleen nog het gedeelte maken dat je het spel weer uit de cache kan verwijderen. Als eerst open je de `gamecache` en daarna verwijder je de cache die gelinkt is met de pagina waarop je bent. Wanneer de gebruiker dus een keer op de `opslaan` knop heeft gedrukt veranderd de state, zodat de gebruiker hem daarna kan verwijderen. De `on:click` krijgt de `deleteCache` functie mee en de tekst is ook veranderd. Wanneer de gebruiker er dus voor de tweede keer op klikt zal de pagina waarop hij zich bevind weer uit de cache worden verwijderd. Ook wordt de offline state naar `false` gezet. Op deze manier is hij niet meer zichtbaar in de overzichtspagina als de gebruiker offline is en zal de tag ook verwijderd worden van de `gameCard`
 
@@ -337,7 +337,7 @@ function deleteCache() {
 
 Ik had Thijs om wat hulp gevraagd om mee te kijken naar een probleem wat ik had. Ik kon de cache wel verwijderen, maar dit onthoude die niet als ik naar een andere pagina ging. Hiervoor moest ik dus een klein stukje code toevoegen aan de `delete` & `add` van de cache. De `game.offline` moest ik naar false of true zetten wanneer de gebruiker op de knop drukte.
 
-Daarna zijn we met de hele groep de test in gegaan. We hadden niet een visueel prototype wat de opdracht gevers konden testen zoals we dit vorige week hadden. Dus wij hadden ons scherm gedeelt deze test en hadden de offline functionaliteit uitgelegd en laten zien en daarna hebben we de gemaakte designs besproken. Ook was de helft van hun groep niet aanwezig waardoor we niet volledig goed hebben kunnen testen. Zelf vind ik dat de twee test personen die niet aanwezig waren de fijnste feedback geven en het meeste praten van de vier. Hierdoor hebben we dus voornamelijk gehoord dat alles goed was en echt minimale iteraties gehoord. Ik vond het zelf natuurlijk wel jammer dat we niet een daadwerkelijke demo hadden om te laten zien, maar daarnaast hebben we wel een hele grote functionaliteit kunnen fixen die ze heel graag in de applicatie wilden hebben.
+Daarna zijn we met de hele groep de test in gegaan. We hadden niet een visueel prototype wat de opdrachtgevers konden testen zoals we dit vorige week hadden. Dus wij hadden ons scherm gedeelt deze test en hadden de offline functionaliteit uitgelegd en laten zien en daarna hebben we de gemaakte designs besproken. Ook was de helft van hun groep niet aanwezig waardoor we niet volledig goed hebben kunnen testen. Zelf vind ik dat de twee test personen die niet aanwezig waren de fijnste feedback geven en het meeste praten van de vier. Hierdoor hebben we dus voornamelijk gehoord dat alles goed was en echt minimale iteraties gehoord. Ik vond het zelf natuurlijk wel jammer dat we niet een daadwerkelijke demo hadden om te laten zien, maar daarnaast hebben we wel een hele grote functionaliteit kunnen fixen die ze heel graag in de applicatie wilden hebben.
 
 <details>
 <summary>Overige notities vanuit het test gesprek</summary>
@@ -357,17 +357,26 @@ Daarna zijn we met de hele groep de test in gegaan. We hadden niet een visueel p
 
 In de middag ben ik bezig gegaan met het uitzoeken van de spam bug. Wanneer je meerdere keren op een spel kaart klikt wordt de URL gedupliceerd en wordt dit in url gezet. Op deze manier kom je altijd uit op een 404 pagina, omdat er geen pagina bestaat die er zo uitziet: `localhost:3000/spellen/spellen/spellen/kat-en-muis`. na een tijdje zoeken heb ik het kunnen fixen door de `href` url absoluut te maken door een `/` aan de voorkant van de url toe te voegen. Nu kan je niet meer spam klikken op het gameCard component.
 
-Daarna ben ik bezig gegaan met het design van de like knop.
+Aan het einde van de dag ben ik bezig gegaan met het maken van een like knop voor op de details pagina's. In eerste instantie heb ik wat onderzoek gedaan naar wat voor like knoppen er allemaal worden gebruikt en ben uiteindelijk met het team samen uitgekomen op een like knop met het aantal likes ernaast. Morgen ga ik beginnen met het maken van deze knop in Svelte.
 
-#### Dinsdag 21 Mei
+#### Dinsdag 1 juni
 
-#### Woensdag 22 Mei
 
-#### Donderdag 23 Mei
 
-#### Vrijdag 24 Mei
+#### Woensdag 2 juni
+
+#### Donderdag 3 juni
+
+
+#### Vrijdag 4 juni
+
+Iedere ochtend beginnen we met ze vieren om even te overleggen wat er deze dag allemaal moet gebeuren en wat er gedaan kan worden. Vandaag was een dag waar we veel gingen proberen te refactoren. We hebben besproken welke punten we allemaal nog moesten verbeteren en daarnaast moesten er nog kleine taken worden opgepakt.
+
+Ik wilde een inhaal slag maken met mijn `product biografie`, zodat ik daar geen stress van krijg wanneer we aan het einde van de meesterproef zijn. Deze dat bestond dus voornamelijk uit het maken van de product biografie en daarnaast heb ik nog af en toe geholpen met het mee kijken naar de refactor wanneer Thijs mijn hulp nodig had. Door middel van de grote refactor kunnen we een consistent product opleveren die voldoet aan de opdracht gever zijn eisen.
 
 ### Reflectie week 2
+
+#### Maandag 7 juni
 
 ## Sprint 4
 
