@@ -361,12 +361,67 @@ Aan het einde van de dag ben ik bezig gegaan met het maken van een like knop voo
 
 #### Dinsdag 1 juni
 
+Vandaag ga ik verder met het maken van de like knop. Het doel van deze like knop is dat dit feedback geeft naar de vak docenten/LO studenten, zodat ze te weten komen welke spellen het beste zijn. Deze informatie kunnen ze dan later weer mee nemen als er nieuwe spellen worden gemaakt. Deze like knop komt te staan op de detail pagina van een spel te staan en wordt gelinkt aan een account waarmee de gebruiker inlogt. Op deze manier kan er maar één keer geliked worden als gebruiker. Wanneer dit volledig werkend is willen we gaan kijken of we ook een sorteer functionaliteit kunnen toevoegen waardoor je dus kan sorteren op spellen met de meeste likes.
 
+![like button](https://im6.ezgif.com/tmp/ezgif-6-32697dd4aa6e.gif)
+
+Dit is wat er uiteindelijk uit is gekomen. De locatie waar de like button nu staat gaat nog veranderd worden en we zijn nog aan het discuseren of we de like / favoriet knop gaan samen voegen naar één button om op deze manier de UX makkerlijker te maken. Zoals je ziet in de _gif_ kan er per gebruiker maar één keer op worden geklikt en kan je hem dus liken, maar ook unliken. Uiteindelijk gaan we hem verbinden aan een account. Op dit moment zit ik nog te wachten op het back-end gedeelte om te kunnen inloggen als vak docent. Op dit moment is Thijs daar nog mee bezig en ga ik met dit gedeelte dus verder als dit af is.
+
+We hebben als groep besloten om een grote refactor te doen van de hele code base om op deze manier de consistentie terug te brengen die er naar een tijdje uit is gegaan. Dit komt natuurlijk doordat je met vier verschillende developers werkt en af en toe wel eens een code standaard vergeet. Ook waren sommige HTML delen niet helemaal semantisch en werden er `classes` gebruikt in de CSS inplaats van de standaard selectoren. Al deze elementen werden mee gepakt in deze grote refactor. In het begin deel hebben Thijs en ik dit gedaan en uiteindelijk heeft Thijs dit afgemaakt. Ook wilde we dit graag doen om voor volgende week een mooi gelikt prototype te laten zien aan de opdracht gever.
 
 #### Woensdag 2 juni
 
+Vandaag ben ik begonnen met wat kleinere issues oppakken die nog open stonden. Ik had de grote taken voor de aankomende test sessie al voltooid en moest eigenlijk wachten een ander team lid om weer door te kunnen. Hierin ben ik als eerst begonnen met het implementeren van een Iconen library. Tot op heden hadden wij alle iconen gedownload en in een static map gezet om ze hieruit op te halen. Dit kan op een veel makkelijkere manier door middel van de material-icon library van google. Ik heb deze in de `script` tags van onze static HTML file aangeroepen en dan kan je de iconen als volgt aanroepen:
+
+`<i class="material-icon" > [Naam Icoon]</i>`
+
+Dit heb ik voor elk huidig icoon wat we hadden gedaan en de gedownloade iconen heb ik kunnen verwijderen. Uiteindelijk hebben we in de refactor nog een apart component hiervoor gemaakt. Hier hoef je dus alleen maar de naam van het icoon mee te geven aan het component en hij wordt ingeladen.
+
+Naast deze taak ben ik het design van Jochem gaan reviewen en heb ik deze nog maals samen met Thijs doorgenomen en gekeken wat we nog zouden kunnen verbeteren. Uiteindelijk heb ik dit gedaan en daarna heb ik direct extra design examples gemaakt die ik kan laten zien tijdens de design review van morgen. 
+
+Na de lunch ben ik bezig gegaan met een _Studie Regie Punt_, dus pak ik morgen weer nieuwe issues op.
+
 #### Donderdag 3 juni
 
+In de ochtend hebben Thijs en ik alleen de refactor van het menu kunnen doen. Hierin hebben wij een aantal dingen veranderd om het wat netter eruit te laten zien. Ook hebben we betere CSS gebruikt en de HTMl semantisch gemaakt. Thijs gaat uiteindelijk verder met de volledige refactor en wij zullen dit uiteindelijk met ze alle doornemen.
+
+<details>
+<summary>Oude navigatie menu</summary>
+
+![Schermafbeelding 2021-06-09 om 15 04 52](https://user-images.githubusercontent.com/40355914/121360014-54049180-c934-11eb-9d84-33ec28ae6027.png)
+
+</details>
+
+<details>
+<summary>Nieuwe navigatie menu</summary>
+
+![Schermafbeelding 2021-06-09 om 15 05 18](https://user-images.githubusercontent.com/40355914/121360051-5b2b9f80-c934-11eb-869e-7eb95fa385f1.png)
+
+</details>
+
+Jochem en Sjoerd hadden in de ochtend een **Design review**. Door deze design review zijn ze gaan kijken hoe ze bepaalde designs konden verbeteren om de user experience beter te maken. Hierin heb ik zie geholpen en hebben we een aantal uur aan gezeten. Uiteindelijk zijn we op verschillende design versies uitgekomen die we kunnen gaan toevoegen in de daadwerkelijke applicatie. Hoogst waarsschijnlijk worden deze mee genomen in het refactor issue die nu open staat.
+
+Nu we steeds meer functionaliteiten krijgen met requests naar de gebouwde API willen we een error handling component hiervoor maken. Tijdens mijn stage werd hier altijd een `snackbar` component voor gebruikt. Ik ben dus bezig gegaan met een component maken hiervoor. Deze kan Thijs dan gebruiken in de error handling met de API requests. 
+
+```
+{#if showSnackbar}
+	<aside in:fly={{ x: -400, duration: 500 }} out:fly={{ x: -400, duration: 500 }}>
+		<h1>{message}</h1>
+		<button on:click={() => (showSnackbar = !showSnackbar)} on:click={() => clearTimeout(timeOut)}
+			>Close</button
+		>
+	</aside>
+{/if}
+```
+
+Later in de middag zijn Thijs en ik samen naar de design review geweest van Vasilis. Hierin hadden wij verschillende functionaliteiten die we wilde testen op UX en dan voornamelijk het kunnen filteren in onze applicatie. Vasilis vertelde ons dat we het beste hiermee naar Koop of Sanne konden gaan, omdat hij hier veel meer verstand van heeft. Deze design review was nog voor de grote refactor van onze code base dus konden we alle overige feedback mooi mee nemen hierbij. Vasilis heeft ons een aantal tips mee gegeven die we konden verbeteren:
+
+- Contrast van de applicatie is op het moment nog best laag, hier moet zeker nog wat aan gedaan worden.
+- Misschien is het verstandig om het filter altijd open te laten staan inplaats van een dropdown.
+- Wit ruimte moet consistent zijn.
+- Goed testen op kleinere telefoons, omdat we niet letterlijk met de gebruikers van deze applicatie kunnen testen.
+
+Aan het einde van de middag zijn ik en Thijs nog eventjes door gegaan met de refactor en hebben we het menu volledig af gemaakt en doorgezet naar de `development` branch. Thijs gaat morgen verder met de refactor en ik ga morgen aan mijn product biografie werken.
 
 #### Vrijdag 4 juni
 
@@ -374,7 +429,7 @@ Iedere ochtend beginnen we met ze vieren om even te overleggen wat er deze dag a
 
 Ik wilde een inhaal slag maken met mijn `product biografie`, zodat ik daar geen stress van krijg wanneer we aan het einde van de meesterproef zijn. Deze dat bestond dus voornamelijk uit het maken van de product biografie en daarnaast heb ik nog af en toe geholpen met het mee kijken naar de refactor wanneer Thijs mijn hulp nodig had. Door middel van de grote refactor kunnen we een consistent product opleveren die voldoet aan de opdracht gever zijn eisen.
 
-### Reflectie week 2
+### Reflectie week 3
 
 #### Maandag 7 juni
 
