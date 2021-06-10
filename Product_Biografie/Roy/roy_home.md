@@ -17,6 +17,15 @@ Deze pagina is voor de product biografie van het project JungleGym. In deze pagi
     - [Woensdag 26 mei](#dinsdag-18-mei)
     - [Donderdag 27 mei](#woensdag-19-mei)
     - [Vrijdag 28 mei](#donderdag-20-mei)
+  - [Reflectie week 2](#reflectie-week-2)
+  - [Sprint 3 - Redesign Applicatie](#sprint-2-redesign-applicatie)
+    - [Maandag 31 mei](#maandag-31-mei)
+    - [Dinsdag 1 juni](#dinsdag-1-juni)
+    - [Woensdag 2 juni](#woensdag-2-juni)
+    - [Donderdag 3 juni](#donderdag-3-juni)
+    - [Vrijdag 4 juni](#vrijdag-4-juni)
+  - [Reflectie week 3](#reflectie-week-3)
+
 
 ## Week 1
 
@@ -320,7 +329,7 @@ Het was een tijd geleden dat ik met een `service-worker` en `manifest` had gewer
 
 Ook al vind ik het designen/maken van de front-end een stuk leuker dit soort functionaliteiten waar ik nog niet zoveel kennis over heb spreken mijzelf ook erg veel aan. Soms vind ik het nog wel steeds lastig dat we in een team werken en dat je bepaalde delen van het project uit handen moet geven. Dit is volkomen logisch, want je kan niet alles in je eentje doen als je in een groep werkt. Dit zijn bepaalde punten waar ik nog aan moet werken en me minder aan moet gaan ergeren.
 
-## Sprint 3
+### Sprint 3 - Redesign applicatie
 
 #### Maandag 31 Mei
 
@@ -431,9 +440,127 @@ Ik wilde een inhaal slag maken met mijn `product biografie`, zodat ik daar geen 
 
 ### Reflectie week 3
 
+In het begin van de week hadden we onze derde test en ik vond deze aardig goed gaan. We hadden hierin weer veel complimentjes gekregen en wat extra feedback wat we mee konden nemen deze week. Het was geen uitgebreide meeting, doordat de helft van het LO studenten team niet aanwezig was. In deze meeting hebben we de punten doorgenomen die we deze week wilden gaan behalen. Vooraf hadden wij afgesproken dat we deze week veel wilden gaan doen aan de UI van de applicatie en het algemene design. Het werd tijd dat we branding gingen doen voor onze applicatie. De sfeer van de jungle in onze applicatie verwerken en een logo maken met de daarbij behoordende Surinaamse kleuren. Ook hebben we deze week een `headless` (CMS) kunnen toevoegen waarbij we dus nieuwe spellen kunnen toevoegen. We hadden zelfs nog tijd over aan het einde van deze sprint om de volledige code base te refactoren.
+
+Ik merkte aan mijzelf dat ik het deze week wel wat lastiger had met taken oppakken dan de voor afgaande weken. Ik wist niet zo goed wat ik kon doen en moest het vaak vragen bij de teamleden. Het issue bord stond ook niet te springen met nieuwe relevanten dingen, waardoor er dus ook niet veel te doen was. Ik neem aan dat dit volgende week weer anders gaat zijn, doordat alle opdrachtgevers er weer bij zijn en we het volledig nieuwe design kunnen laten zien. Week vier zal ook de laatste week zijn dat we grotere functionaliteiten gaan toevoegen dus we moeten in de aankomende sprint alle laatste puntjes gaan wegwerken.
+
+Over het algemeen mogen we heel blij zijn met hoever we zijn gekomen in deze drie weken. We hebben de `Must haves` van onze stories zo goed als af en zijn nu al bezig met veel verschillende `Should haves`. Ik vind overigens ook dat de applicatie nu in een mooie staat is met het nieuwe design dat is toegevoegd en de globale refactor die nu wordt gedaan. Ook al hoeven we geen productie waardig project neer te zetten vind ik toch dat we daar naartoe aan het werken zijn.
+
+### Sprint 4 - Laatste stappen tot een succes
+
 #### Maandag 7 juni
 
-## Sprint 4
+In de ochtend zijn we als eerste ons gaan voorbereiden op de derde test sessie met de opdracht gever. We maken altijd voordat we beginnen een _google docs_ file aan waarin we de verschillende vragen zetten. Ook zetten we de notities tijdens het gesprek hierin om op deze manier alles van de test sessie terug te vinden in een file. Deze week hebben we best veel functionaliteiten om te laten zien en ben erg benieuwd wat de LO studenten ervan gaan vinden. Zo wilde we het nieuwe design laten zien wat we hadden gemaakt en het hierbij horende logo. Over het logo + design waren ze razend enthousiast en vonden ze het er geweldig uitzien. Thijs heeft de refactor in het weekend nog doorgezet, hierin heeft hij direct het design mee genomen en kunnen we deze dus live in een prototype laten zien. Ook hebben we de `headless` (CMS) uitgelegd en op deze manier kunnen er dus spellen worden toegevoegd aan de interface. We hebben ze ook gevraagd om dit daadwerkelijk van de week te gaan doen om uit te testen of ze het snappen en of er nog vragen/onduidelijkheden zijn.
+
+De vragen die we hebben gesteld tijdens het test gesprek:
+
+**Is het een optie om de homepagina samen te voegen met de spellen overzicht pagina?**
+> Homepagina willen we eigenlijk apart houden. Misschien meer links naar het speloverzicht om ze meer te linken met elkaar.
+
+**Is het nodig om naast een filter functie ook een order knop te hebben?**
+> Ze hadden hier nog nooit overna gedacht en is eigenlijk wel handig. Dus alle nieuwe spellen komen boven aan te staan, maar als er een spel wordt bijgewerkt komt deze ook boven aan te staan.
+
+**Het zijn een hoop opties die jij de gebruiker geeft. Wij snappen het verschil tussen deze opties, maar zijn het er niet te veel?**
+> Itereren op verschillende versies, posities van de knoppen, bij elkaar/los van elkaar. Meer review voor docenten ( dus ipv like meer review met sterren en tekst). Downloaden en favorieten samen voegen?
+
+**Zouden jullie een zoekfunctie willen?**
+> Ja, het is altijd handig om te kunnen zoeken in een applicatie met een grote lijst. Wel alleen op de titel en niet op overige filter opties.
+
+Nadat we klaar waren met de test sessie zijn we alle notities gaan omzetten in issues op github en daarna hebben we ze onderling verdeelt. Voordat we aan de issues gaan beginnen hebben we eerst met ze alle de refactor doorgenomen om te kijken of we alles daadwerkelijk snapte wat Thijs had gedaan. Na een aantal kleine typescript vraagjes van mijn kant hebben we hem door gemerged naar development om hier op verder te gaan werken met de nieuwe issues. 
+
+Ik ben begonnen aan het front-end gedeelte van de `favorieten` pagina ook wel **Mijn gymlessen** genoemd. Wij willen dus dat vak docenten de spellen in hun favorieten lijst kunnen opslaan om ze op deze manier makkelijk terug te vinden. Dit gedeelte zit gelinkt aan de inlog functionaliteit. Dus wanneer dit volledig werkend is zal een gebruiker moeten inloggen om de favorieten functionaliteit te kunnen uitvoeren. Ook zal de `inloggen` knop in het navigatie menu veranderen naar `account` onder deze tab komt ook de mijn gymlessen pagina waar de vak docenten dus de spellen kunnen terug vinden.
+
+![Schermafbeelding 2021-06-10 om 09 01 10](https://user-images.githubusercontent.com/40355914/121479548-6df0b380-c9ca-11eb-8f08-94f1aab9eeb3.png)
+
+Ik kon de favorieten pagina nog niet volledig af maken, doordat de back-end nog verder ontwikkeld moest worden. Ik ben samen met Thijs bezig gegaan om het `snackbar` component globaal beschikbaar te maken. In eerste instantie wilde we dit doen door hem op de `__layout` pagina te zetten van svelte, maar dit lukte uiteindelijk niet. Daarna zijn we gaan werken met een `writable store` om op deze manier globaal de message te kunnen doorgeven aan de snackbar. Op deze manier kan je in elke file een subscribe functie aanroepen op deze `store` en daar de message aan mee geven en dan kan je het snackbar component laten zien. Een `writable store` is een object met een subscribe functionaliteit waarmee je bepaalde files die deze subscribe functie gebruiken kan laten weten wanneer de `store value` veranderd.
+
+Op deze manier ziet de `subscribe` functionaliteit er nu uit:
+
+```
+messageStore.subscribe((newMessage) => {
+	if (newMessage) {
+		showSnackbar = true;
+		message = newMessage;
+		timeOut = setTimeout(() => {
+			showSnackbar = false;
+		}, 5000);
+	}
+});
+```
+
+En dit is hoe de store eruit ziet:
+
+```
+import { writable } from 'svelte/store';
+
+export const messageStore = writable(undefined)
+```
+
+Ik was verbaast dat dit zo makkelijk werkte en vond het eigenlijk zonde dat we niet eerder in dit project gebruik hadden gemaakt van de `writable store`. Ik ga kijken of ik in de loop van deze week nog maals een writable store object kan maken, zodat ik nog een beetje kan oefenen hiermee.
+
+#### Dinsdag 8 juni
+
+In de ochtend hadden we een gesprek met Joost. Hierin hadden we besproken wat we tot nu toe hadden staan en Joost was erg blij met het **dream team**. Hij had een paar kleine opmerkingen over een design probleempje die we hadden, maar daarin tegen was alles goed en is die benieuwd wat we gaan opleveren aan de eind van volgende week.
+
+Ik heb in eerste instantie nog wat verder gewerkt aan de favorieten pagina. Hierin wilde ik een terug knop hebben, omdat het een sub pagina is van `account`. Deze terug knop wordt vaker gebruikt in onze applicatie dus heb ik er een apart component van gemaakt die je kan aanroepen.
+
+Als volgende issue heb ik het aanzetten van de overige filters opgepakt. Tot op heden hadden we alleen `spelsoorten` aanstaan als filter, doordat deze als enige werkten met de API. Thijs had al een tijdje geleden gefixt dat de andere filters ook werkten ze moesten alleen nog aanworden gezet. Aankomende donderdag hebben wij een design review en hier willen wij graag de filters laten zien om extra feedback op te krijgen. Als eerst ben ik de titels gaan doorgeven op een correcte manier. Dus met hoofdletters en de goede benamingen hiervan. Op deze manier konden we ze linken met de API en kregen we dus de gefilterde data terug.
+
+Voorheen was de titel van de spellen boven aan het filter in het engels. Dit hebben we veranderd door middel van een nieuwe `prop` toe te voegen: `filterQuery="category"` deze naam moet precies hetzelfde zijn als die vanuit de API, zodat we ze dus kunnen linken. Nu kan de filter titel prop de nederlandse vertaling van de filter titel mee krijgen om op deze manier ze te kunnen scheiden.
+
+![Schermafbeelding 2021-06-10 om 12 26 39](https://user-images.githubusercontent.com/40355914/121509861-583db700-c9e7-11eb-9f7f-a9806dc1c114.png)
+
+Wanneer er een filter aan staat komt er een tag boven de spellen te staan met de naam van het filter dat is aangezet. Deze kan je weghalen door erop te klikken. In eerste instantie was alleen `categorie` beschikbaar. Nu is deze filter tag voor elk filter beschikbaar en zal deze boven de spellen komen te staan als het filter daadwerkelijk aan staat. Ook wanneer je dus op deze tag klikt verwijderd die het element maar ook het gedeelte van de eigen filter query achter de URL.
+
+![Schermafbeelding 2021-06-10 om 12 27 50](https://user-images.githubusercontent.com/40355914/121509892-612e8880-c9e7-11eb-96fa-be8b76fb379c.png)
+
+Wanneer het filter form gesubmit werd moest hij een query parameter doorsturen achter de URL. Deze werd continue verdubbeld als je het filter form twee keer verstuurde. Ik ben samen met Thijs aan deze issue gaan zitten en we hebben samen het volgende stuk code gemaakt hiervoor. We maken een nieuwe array door middel van een `.map` en hier voegen we de `filterquery` en de `activeFilter` in toe. Deze slaan we op in de `queries` variabele en daarna geven we deze variabele door aan de `URLSearchParams`. Daarna kijken we voor elke query entrie of die al voorkomt in de `filterQuery` en wanneer dit niet zo is voegen we hem bij de URL query param toe.
+
+```
+function submitForm() {
+	let queries = filterButtons.map((activeFilter) => [filterQuery, activeFilter]);
+	const searchParams = new URLSearchParams(queries);
+	for (const [key, value] of query.entries()) {
+		if (key !== filterQuery) {
+			searchParams.append(key, value);
+		}
+	}
+	goto(`/spellen/?${searchParams.toString()}`).then(() => closeFilter());
+}
+```
+
+Nadat we dit werkend hebben gekregen ben ik gestopt voor vandaag en morgen maak ik de issue verder af. Op het moment is er nog een bug in het doorgeven van de `minimumPlayers`. Deze ga ik morgen proberen te fixen.
+
+#### Woensdag 9 juni
+
+In de ochtend ben ik door gegaan met het maken van de filters. Er was een filter die ik nog niet werkend had gekregen en dat was de `minimumPlayers` filter. Het filter form waar deze in wordt gemaakt moest op een andere manier verstuurd worden, doordat het een `Number` input was inplaats van een `checkbox` de code hiervoor zag er uiteindelijk zo uit:
+
+```
+function submitMinimalPlayerForm(minimalPlayerCount) {
+	let queries = [filterQuery, minimalPlayerCount];
+	const searchParams = new URLSearchParams([queries]);
+	for (const [key, value] of query.entries()) {
+		if (key !== filterQuery) {
+			searchParams.append(key, value);
+		}
+	}
+	goto(`/spellen/?${searchParams.toString()}`).then(() => closeFilter());
+}
+```
+
+Dit stukje code is ongeveer hetzelfde als wat ik gister had gemaakt, dus het was makkelijk te inplementeren. Ook heb ik een `writable store` aangemaakt voor het onthouden van de `spelers_count`. Op deze manier bleef het getal in het filter form altijd staan op de laatst gekozen getal. Heb hiervoor ook de `decrease` en `increase` functies wat moeten aanpassen door een update te gebruiken op de store variabele.
+
+Nadat ik dit had gedaan heb ik de styling van het login form opgepakt. Deze moest in de huisstyle van onze applicatie komen. Thijs is de back-end hiervoor aan het maken en ik ben met de front-end bezig gegaan.
+
+![Schermafbeelding 2021-06-10 om 13 12 21](https://user-images.githubusercontent.com/40355914/121515510-8c1bdb00-c9ed-11eb-9e32-2892045fa470.png)
+
+De rest van de middag heb ik gewerkt aan documentatie. Nu ik dit heb gedaan loop ik weer helemaal bij met mijn eigen product biografie.
+
+#### Donderdag 10 juni
+
+#### Vrijdag 11 juni
+
+### Reflectie week 4
 
 ## sprint 5
 
