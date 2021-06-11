@@ -560,6 +560,8 @@ De rest van de middag heb ik gewerkt aan documentatie. Nu ik dit heb gedaan loop
 
 In de ochtend hadden Thijs en ik onze tweede design review. Deze keer was dit samen met Koop. Hierin wilde wij de offline pagina en de filters gaan laten reviewen. We hebben aangegeven dat we zaten na te denken om de download / favorieten button samen te voegen om op deze manier de technische kant uit het verhaal te halen. Op deze manier kan de vak docent in suriname een spel toevoegen aan zijn `gym lessen` en op deze manier zijn ook de spellen direct offline beschikbaar. Ook gaf koop aan dat we gebruik kunnen maken van wat extra feedback zoals iconen of een tooltip die uitlegd aan de gebruiker wat er precies gebeurd en wat hij kan doen.
 
+Het tweede deel van de review ging voornamelijk over het filteren op de speloverzicht pagina. Hiermee waren we vorige keer ook naar de review gegaan, maar Vasilis vertelde ons dat we beter koop konden gaan.
+
 
 #### Vrijdag 11 juni
 
