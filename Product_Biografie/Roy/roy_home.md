@@ -616,11 +616,34 @@ Uiteindelijk zijn we tot hier gekomen en heeft Thijs besloten om in het weekend 
 
 ### Reflectie week 4
 
+Dit is onze laatste week waar we daadwerkelijk nog grotere functionaliteiten kunnen toevoegen aan het project, maar ook de week waar we eigenlijk moeten gaan afronden. Ik ben nogmaals erg trots op wat we hebben kunnen neerzetten als team. Ook de werk flow waarin alles is gegaan en de dagelijkse stand-ups zijn erg fijn. Dus over het algemeen is de organisatie in ons team erg fijn en ook deze week weer helemaal goed gegaan. 
 
+Natuurlijk hebben we elke week een gesprek met de opdracht gevers van dit project. Tot nu toe is elk gesprek super positief gegaan en hebben we er veel uit kunnen halen. Hetzelfde geld ook voor deze week. We hadden een prototype laten zien en hoorde alleen maar positieve feedback en we hadden natuurlijk veel aan het uiterlijk van de applicatie gewerkt en kregen hier alleen maar complimenten op. Daarnaast hebben we dus gekeken wat we nog voor elkaar kunnen krijgen deze week en hebben we met ze afgesproken voor de volgende meeting. Volgende week is natuurlijk ook de oplever week en zullen we dus erg veel moeten gaan werken aan de documentatie. We hebben dus met ze alle afgesproken dat we tot het eind van deze week nog issues gaan oppakken en in de laatste week alleen nog gaan werken aan de documentatie.
 
+In het begin van de week heb ik aardig wat issues kunnen oppakken om stukken van de applicatie net iets beter te maken dit kan je natuurlijk ook terug lezen in de dag overzichten die ik schrijf. Toch denk ik wel dat de begin van de week een stuk productiever was dan het laatste gedeelte van de week. Ik merk altijd heel erg aan mezelf wanneer ik documentatie moet gaan schrijven dat er stukken zijn waarop ik vast loop en dit een stuk langer duurt dan ik eigenlijk wil. 
+ 
 # Week 5
+
+In deze periode gaan we voornamelijk werken aan de documentatie van het project. Dit gaan wij doen in onze [GitBook](https://junglegym.gitbook.io/junglegym-documentation/). Hier gaan we onze design rationale schrijven. Ook zal hier extra informatie over het project te vinden zijn. Op deze manier kunnen we het opleveren aan de opdracht gever en zullen zij hiermee naar een ander bedrijf kunnen toestappen om dit project productie waardig te maken. 
 
 ## Project Reflectie
 
+> De workflow
+  > GitHub
+  > Code confenties
 
+> Samenwerking
+  > Stand-UP
+  > Code review
+  > Dagelijks in discord
+
+> Svelte KIT
+
+> Test sessies
+
+> Code / design reviews
+
+> wat heb je geleerd?
+
+> Conclusie
 
