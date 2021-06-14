@@ -18,14 +18,22 @@ Deze pagina is voor de product biografie van het project JungleGym. In deze pagi
     - [Donderdag 27 mei](#woensdag-19-mei)
     - [Vrijdag 28 mei](#donderdag-20-mei)
   - [Reflectie week 2](#reflectie-week-2)
-  - [Sprint 3 - Redesign Applicatie](#sprint-2-redesign-applicatie)
+  - [Sprint 3 - Redesign Applicatie](#sprint-3-redesign-applicatie)
     - [Maandag 31 mei](#maandag-31-mei)
     - [Dinsdag 1 juni](#dinsdag-1-juni)
     - [Woensdag 2 juni](#woensdag-2-juni)
     - [Donderdag 3 juni](#donderdag-3-juni)
     - [Vrijdag 4 juni](#vrijdag-4-juni)
   - [Reflectie week 3](#reflectie-week-3)
-
+  - [Sprint 4 - Laatste stappen tot een succes](#sprint-4-laatste-stappen-tot-een-succes)
+    - [Maandag 7 juni](#maandag-7-juni)
+    - [Dinsdag 8 juni](#dinsdag-8-juni)
+    - [Woensdag 9 juni](#woensdag-9-juni)
+    - [Donderdag 10 juni](#donderdag-10-juni)
+    - [Vrijdag 11 juni](#vrijdag-11-juni)
+  - [Reflectie week 4](#reflectie-week-4)
+- [Week 5](#week-5)
+  - [Project Reflectie](#project-reflectie)
 
 ## Week 1
 
@@ -554,18 +562,65 @@ Nadat ik dit had gedaan heb ik de styling van het login form opgepakt. Deze moes
 
 ![Schermafbeelding 2021-06-10 om 13 12 21](https://user-images.githubusercontent.com/40355914/121515510-8c1bdb00-c9ed-11eb-9e32-2892045fa470.png)
 
-De rest van de middag heb ik gewerkt aan documentatie. Nu ik dit heb gedaan loop ik weer helemaal bij met mijn eigen product biografie.
+De rest van de middag heb ik gewerkt aan de documentatie.
 
 #### Donderdag 10 juni
 
 In de ochtend hadden Thijs en ik onze tweede design review. Deze keer was dit samen met Koop. Hierin wilde wij de offline pagina en de filters gaan laten reviewen. We hebben aangegeven dat we zaten na te denken om de download / favorieten button samen te voegen om op deze manier de technische kant uit het verhaal te halen. Op deze manier kan de vak docent in suriname een spel toevoegen aan zijn `gym lessen` en op deze manier zijn ook de spellen direct offline beschikbaar. Ook gaf koop aan dat we gebruik kunnen maken van wat extra feedback zoals iconen of een tooltip die uitlegd aan de gebruiker wat er precies gebeurd en wat hij kan doen.
 
-Het tweede deel van de review ging voornamelijk over het filteren op de speloverzicht pagina. Hiermee waren we vorige keer ook naar de review gegaan, maar Vasilis vertelde ons dat we beter koop konden gaan.
+Het tweede deel van de review ging voornamelijk over het filteren op de speloverzicht pagina. Wij hadden zelf nog erg veel twijfels over de flow van de filters. Als de gebruiker een van de filter wilt toevoegen moet er meerdere keren geklikt worden voordat er een filter aanstaat. Er moeten dus veranderingen in komen. Vanuit het gesprek kwam het erop neer dat we meer feedback aan de gebruiker moeten geven. Dit konden we doen door middel van de kleinere filters daadwerkelijk in het uitklap menu te laten zien. Ook moeten we gaan kijken of we de gebruikers feedback kunnen geven bij de filter opties zelf. Hier moesten wij denken aan bijv: `16 gefilterde items beschikbaar` en deze zin zal telkens veranderen wanneer er een filter uit of aan wordt gezet. Op deze manier laat je de gebruiker zien hoeveel items er zichtbaar worden. Dit konden we daarnaast ook als titel gebruiken boven de kaartjes. Wij hadden nog niet bedacht wat voor titel we boven de beschikbare spellen wilden hebben.
 
+Wanneer er een filter aanstaat komt er onder de dropdown een `tag` te staan met de filter titel hierin. Er werd ons verteld dat het juist handig is om alle geselecteerde filters hier neer te zetten. Ook al is dit een grote lijst het is een stuk feedback die de gebruiker nodig heeft. Hiervoor kunnen we wellicht ook een andere manier voor gaan verzinnen dat het niet zoveel ruimte inneemt.
+
+Vandaag was een dag voor veel meetings en ons eind plan bedenken. We hebben als groep veel code geschreven en wat minder de documentatie gedaan, waardoor we nu de laatste week voornamelijk willen gebruiken om alles te gaan documenteren. De applicatie die wij hebben gemaakt is meer dan af voor hoeveel tijd we erin hebben besteedt. Wij hebben dus als groep afgesproken wie welk gedeelte van de documentatie gaat doen. Natuurlijk moet iedereen zijn eigen _product biografie_ schrijven, maar daarnaast moeten ook alle features onderbouwt worden. We hebben een onderlinge verdeling gemaakt hiervoor en gaan hier volgende week mee bezig.
+
+In het begin van de middag ben ik een aantal feedback punten gaan verwerken uit de design review. Hierin wilde ik voornamelijk gaan kijken naar hoe je een `button` meer affordance kan geven. Hier heb ik onderzoek voor gedaan en een aantal artikelen gelezen.
+
+> [How to Use Affordances in User Interfaces](https://uxplanet.org/ux-design-glossary-how-to-use-affordances-in-user-interfaces-393c8e9686e4)
+
+> [Understanding affordances in UI design](https://uxdesign.cc/understanding-affordance-in-ui-design-4b4ddbdd0b30)
+
+Uiteindelijk zijn we eruit gekomen om wat vaker een achtergrond kleur te gebruiken en daarnaast ook een `box-shadow`. Op deze manier geef je de gebruiker een affordance dat ze er daadwerkelijk op kunnen klikken. In het design hebben we dat op deze manier mee genomen:
+
+![Schermafbeelding 2021-06-14 om 12 02 24](https://user-images.githubusercontent.com/40355914/121875183-7584c500-cd08-11eb-9e80-c9ca670f8ef9.png)
 
 #### Vrijdag 11 juni
 
+In de ochtend ben ik voornamelijk bezig geweest met wat kleine aanpassingen in mijn _product biografie_ en hebben we een overleg gehad met wat voor features we nou nog willen afkrijgen voor de oplevering. Ook hebben we gekeken naar het issue bord op github en een aantal stories op `toekomst` gezet of `out-of-scope`. Op deze manier hebben we een overzicht met wat we nog allemaal gaan doen voor het einde. Ik vind dat wij een grote applicatie opleveren en uiteindelijk meer hebben gedaan dan dat we in eerste instantie wilden doen. Dus een soort van slot op de openstaande issues is dan wel fijn, zodat je daar rust in kan krijgen en op deze manier kunnen we ons gaan focussen op de documentatie.
+
+In de middag zijn Thijs en ik bezig gegaan met een van de laatste features die we wilde toevoegen. We zijn van plan om het offline beschikbaarheid en het opslaan in favorieten samen tevoegen tot een lijst waar alles instaat voor de gebruiker. In eerste instantie waren we gaan kijken naar de interface en hoe we deze kunnen gaan veranderen. Ik had van te voren al een branch aangemaakt en hierin de like knop verwijderd en de `offline opslaan` knop naar boven gezet en deze een stuk meer affordance gegeven dan onze buttons in eerste instantie hadden.  Nadat we samen hadden doorgenomen wat we allemaal moesten gaan maken zijn we als eerst naar het `Mijn Gymles` scherm gaan kijken. Hier moeten we de gebruiker een bepaalde feedback geven wanneer hij nog niet is ingelogd. Het moet de gebruiker dus een uitleg geven over wat de pagina doet, maar ook aangeven dat de gebruiker moet inloggen om deze pagina uberhaupt te kunnen gebruiken.
+
+![Schermafbeelding 2021-06-14 om 12 23 20](https://user-images.githubusercontent.com/40355914/121877942-7408cc00-cd0b-11eb-93ab-56b618cc0963.png)
+
+Wanneer de gebruiker is ingelogd kunnen er spellen worden toegevoegd aan deze pagina. Het tweede bericht dat de gebruiker te zien krijgt over het inloggen is dan niet meer zichtbaar en als de gebruiker een van de spellen heeft toegevoegd komt die hierin te staan en is het eerste bericht ook niet meer zichtbaar. Op deze manier geef je de gebruiker genoeg feedback en uitleg over de feature.
+
+![Schermafbeelding 2021-06-14 om 12 23 39](https://user-images.githubusercontent.com/40355914/121878353-e9749c80-cd0b-11eb-8474-b48dea7d9462.png)
+
+Doordat we een homepagina hebben met hierin een aantal onderwerpen zoals; Populair, Uitgelicht en nu ook **favorieten** willen we de gebruiker hier ook feedback geven om ze te begeleiden door de applicatie. We hebben een zero state die de gebruiker ziet als hij op de homepagina komt, maar daarnaast gaat hij ook naar het tweede element in de carrousel wanneer deze aanwezig is.
+
+<details>
+<summary>Zero state favorieten lijst</summary>
+
+![Schermafbeelding 2021-06-14 om 12 24 01](https://user-images.githubusercontent.com/40355914/121878684-4b350680-cd0c-11eb-8abd-a2f75038a2ad.png)
+
+</details>
+
+<details>
+<summary>Active state favorieten lijst</summary>
+
+![Schermafbeelding 2021-06-14 om 12 23 58](https://user-images.githubusercontent.com/40355914/121878735-56883200-cd0c-11eb-8b1f-a74a3e4558ea.png)
+
+</details>
+
+Uiteindelijk zijn we tot hier gekomen en heeft Thijs besloten om in het weekend nog verder te gaan aan deze feature om te kijken of hij ze daadwerkelijk in de favorieten lijst kan krijgen. Dit is meer het back-end gedeelte en we hadden hiervoor dus geen tijd meer om dit samen te doen.
+
 ### Reflectie week 4
 
-## sprint 5
+
+
+# Week 5
+
+## Project Reflectie
+
+
 
