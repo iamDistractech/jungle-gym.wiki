@@ -38,7 +38,8 @@ Deze eerste week hebben we veel knopen doorgehakt. We hebben beslissingen gemaak
 We hebben gekozen om te werken met een relatief nieuw framework, Svelte / SvelteKit. Dit is een compiler waarmee je “gemakkelijk” single page applications kan maken. SvelteKit zorgt ervoor dat er een ingebouwde functionaliteit zit voor PWA. Dit komt goed van pas in ons project.
 
 
-FOTO SVELTE
+![1200px-Svelte_Logo svg](https://user-images.githubusercontent.com/55760122/122030834-66684a80-cdce-11eb-8a97-661d1e4031eb.png)
+
 
 ### Mijn bijdrage
 Deze week hebben we veel besproken. Jochem en Thijs zijn meer bezig geweest met het opzetten van het project. Omdat Roy en ik eigenlijk nog maar weinig ervaring hebben met frameworks hebben wij ervoor gekozen de Svelte Tutorial die doen. Deze tutorial is van Svelte zelf en hierin worden veel uitleg en voorbeelden gegeven. Natuurlij is dit niet het enige… Ik heb twee stories opgepakt:
