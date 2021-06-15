@@ -38,6 +38,7 @@ Deze eerste week hebben we veel knopen doorgehakt. We hebben beslissingen gemaak
 We hebben gekozen om te werken met een relatief nieuw framework, Svelte / SvelteKit. Dit is een compiler waarmee je “gemakkelijk” single page applications kan maken. SvelteKit zorgt ervoor dat er een ingebouwde functionaliteit zit voor PWA. Dit komt goed van pas in ons project.
 
 <img width="260" alt="Svelte Logo" src="https://user-images.githubusercontent.com/55760122/122030834-66684a80-cdce-11eb-8a97-661d1e4031eb.png">
+<br>
 
 
 ### Mijn bijdragen
@@ -119,9 +120,9 @@ Jochem en ik zijn deze week ook druk bezig geweest met het maken van nieuwe desi
 <img width="362" alt="detail-1" src="https://user-images.githubusercontent.com/55760122/122031080-a4656e80-cdce-11eb-821e-376859d4694c.png">
 
 <img width="368" alt="detail-2" src="https://user-images.githubusercontent.com/55760122/122031163-bc3cf280-cdce-11eb-9d90-faf0107b6e01.png">
-
 <br>
-**Zelfreflectie** <br>
+
+### Zelfreflectie <br>
 Vorige week had ik nog redelijk veel struggles met Svelte. Deze week merkte ik dat veel van deze onduidelijkheden wegvielen. Dit stimuleert je ook om weer nieuwe dingen te leren en meer issues op te pakken. Wanneer ik aan bepaalde issues begin weet ik soms eigenlijk niet hoe ik dit ga doen. Deze week heb ik geprobeerd een lijstje te maken met alle stappen die ik moet voldoen om de story op done te krijgen. Dit werkte erg goed voor mij. Hierdoor weet ik wat ik aan het doen ben, probeer ik niet gelijk meer voor elkaar te krijgen en hou ik overzicht over mijn progressie.
 
 Ook vond ik het erg leuk om veel bezig te zijn met designen. Dit is afgelopen jaren echt een hobby van mij geworden. Tijdens deze minor heb ik ook wel dingen moeten designen maar toch niet zo serieus en pixel-precies als dat het in dit project moet. Ik ben blij met het resultaat!
@@ -148,11 +149,13 @@ Naast een hele mooie filterfunctie heb ik deze week ook een zoekveld ingebouwd. 
 
 <img width="372" alt="zoek" src="https://user-images.githubusercontent.com/55760122/122031244-d1198600-cdce-11eb-8edd-df4d1a1e0d15.png">
 <br>
+<br>
 
 **PWA** <br>
 Verder heb ik deze week gewerkt aan het PWA gedeelte. Door bepaalde settings kun jij er voor zorgen dat jouw PWA net als een native app overkomt. Dit heb ik gedaan met behulp van app icons, splash-screens, de browser balk weghalen op telefoons, etc.
 
-<img width="372" alt="splash-screen" src="https://user-images.githubusercontent.com/55760122/122031505-0f16aa00-cdcf-11eb-852c-5f5225e48924.png">
+<img width="312" alt="splash-screen" src="https://user-images.githubusercontent.com/55760122/122031505-0f16aa00-cdcf-11eb-852c-5f5225e48924.png">
+<br>
 <br>
 
 
