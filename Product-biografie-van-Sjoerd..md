@@ -1,4 +1,3 @@
-# Product biografie van Sjoerd.
 
 ## Inhoudsopgave
 
