@@ -83,7 +83,7 @@ Wat ik wel erg grappig vind is dat ik tijdens het uren vastlopen wel merkte dat 
 ### Meeting met klant
 Natuurlijk begint de week weer met de wekelijkse meeting op maandag-ochtend. In deze meeting laten we het gemaakte werk van afgelopen week zien. De opdrachtgevers hadden geen idee wat ze zagen. We hebben een app gemaakt die offline kan?!?!?! Leuk om te zien dat we met zo’n feature iemand helemaal blij kunnen maken. 
 
-Foto offline
+![foto-offline](https://user-images.githubusercontent.com/55760122/122030949-8566dc80-cdce-11eb-9311-bb760dac46ee.png)
 
 Ook vonden ze het leuk om te zien dat je op dit moment de flow goed kon testen. Het waren geen losse pagina’s meer, het werd een echt werkende app. 
 
@@ -97,11 +97,13 @@ Deze week was ik een stuk productiever dan vorige week. In plaats van meerdere d
 **Homepage**
 In ons gesprek van maandag gaven ze aan dat er ook een home pagina moest komen. Dit zou een pagina moeten worden waarin een aantal spellen aantrekkelijk aangeboden worden. Bijvoorbeeld de nieuwste spellen, favoriete spellen, 1 (door hun gekozen) uitgelicht spel, enz. Hier heb ik een ontwerp voor gemaakt en deze omgezet in een prototype.
 
-Foto home
+![home-screen](https://user-images.githubusercontent.com/55760122/122030992-8ef04480-cdce-11eb-9ebd-cec6beb7fbd8.png)
 
 **Filters**
 We hebben besloten dat hete handig is om de gebruiker een keuze te geven om alle geselecteerde filters in 1 keer uit te zetten. Ik heb ervoor gekozen dit te doen d.m.v. een icon die alle resultaten weer laat zien. 
 Ook vinden wij het niet heel duidelijk aangegeven wanneer er een filter geselecteerd is. Zo heb ik dit opgelost met een extra knop die duidelijkheid geeft en waarmee je met 1 klik op de knop de filter kan uitschakelen. 
+
+![filter](https://user-images.githubusercontent.com/55760122/122031044-9b749d00-cdce-11eb-8c90-27dd3a8f84b2.png)
 
 **Detail pagina**
 Jochem en ik zijn deze week ook druk bezig geweest met het maken van nieuwe designs. Zo is bijvoorbeeld zelfs onze hele huisstijl aangepast. Ok hebben we de detail-pagina maar eens onder handen genomen. In het begin van het project hebben we al de informatie netjes neergezet maar nooit meer naar gekeken. De pagina is nu een stuk gebruiksvriendelijker en duidelijker.
