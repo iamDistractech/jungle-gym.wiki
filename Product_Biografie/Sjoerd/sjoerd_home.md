@@ -108,7 +108,9 @@ Ook vinden wij het niet heel duidelijk aangegeven wanneer er een filter geselect
 **Detail pagina**
 Jochem en ik zijn deze week ook druk bezig geweest met het maken van nieuwe designs. Zo is bijvoorbeeld zelfs onze hele huisstijl aangepast. Ok hebben we de detail-pagina maar eens onder handen genomen. In het begin van het project hebben we al de informatie netjes neergezet maar nooit meer naar gekeken. De pagina is nu een stuk gebruiksvriendelijker en duidelijker.
 
-Fotos detail
+<img width="362" alt="detail-1" src="https://user-images.githubusercontent.com/55760122/122031080-a4656e80-cdce-11eb-821e-376859d4694c.png">
+
+<img width="368" alt="detail-2" src="https://user-images.githubusercontent.com/55760122/122031163-bc3cf280-cdce-11eb-9d90-faf0107b6e01.png">
 
 **Zelfreflectie**
 Vorige week had ik nog redelijk veel struggles met Svelte. Deze week merkte ik dat veel van deze onduidelijkheden wegvielen. Dit stimuleert je ook om weer nieuwe dingen te leren en meer issues op te pakken. Wanneer ik aan bepaalde issues begin weet ik soms eigenlijk niet hoe ik dit ga doen. Deze week heb ik geprobeerd een lijstje te maken met alle stappen die ik moet voldoen om de story op done te krijgen. Dit werkte erg goed voor mij. Hierdoor weet ik wat ik aan het doen ben, probeer ik niet gelijk meer voor elkaar te krijgen en hou ik overzicht over mijn progressie.
@@ -135,7 +137,7 @@ Foto logo
 **Zoekbalk**
 Naast een hele mooie filterfunctie heb ik deze week ook een zoekveld ingebouwd. Hiermee zou je de naam van een spel kunnen invoeren en deze als resultaat krijgen. Ik vond het een hele leuke task. Door Svelte was het even uitzoeken maar uiteindelijk viel het reuze mee hoe lastig het was.
 
-Foto zoek
+<img width="372" alt="zoek" src="https://user-images.githubusercontent.com/55760122/122031244-d1198600-cdce-11eb-8edd-df4d1a1e0d15.png">
 
 **PWA**
 Verder heb ik deze week gewerkt aan het PWA gedeelte. Door bepaalde settings kun jij er voor zorgen dat jouw PWA net als een native app overkomt. Dit heb ik gedaan met behulp van app icons, splash-screens, de browser balk weghalen op telefoons, etc.
