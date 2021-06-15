@@ -61,6 +61,7 @@ Na een goede eerste week hebben we opnieuw een meeting met de opdrachtgevers. Di
 Tijdens het testen schrokken ze eigenlijk een beetje. Dit kwam omdat ze niet verwacht hadden dat wij dit al in 1 week neergezet zouden hebben. Ze waren aangenaam verast over het uiterlijk, de gebruiksvriendelijkheid en de filter functionaliteit. 
 
 ![first-design](https://user-images.githubusercontent.com/55760122/122032452-ed69f280-cdcf-11eb-9762-4da19cb30275.png)
+<br>
 
 Na het testen hebben we gekeken wat wij aankomende week gaan opleveren. Toen legde ik uit over het offline(PWA) gedeelte en toen viel hun mond letterlijk open. Ze hadden hier nog nooit van gehoord en hadden geen idee dat dit enigszins mogelijk was, leuk om de reacties te zien. 
 
@@ -72,13 +73,13 @@ Deze week heb ik veel gewerkt aan het offline gedeelte. Allereerst heb ik een ma
 Ook heb ik aan de filterfunctie gewerkt. We hebben tijdens ons gesprek met de opdrachtgever wat feedback gekregen over bepaalde punten. 
 
 ![first-filter](https://user-images.githubusercontent.com/55760122/122032646-20ac8180-cdd0-11eb-86a2-9938b208e3c0.png)
-
+<br>
 
 ### Zelfreflectie 
 Voor mij ging deze week iets moeizamer dan de vorige. Ik merkte dat met een framework alles anders moet. Met het offline beschikbaar maken van de spel pagina’s heb ik lang zitten “kloten”. Dit komt ook doordat er over SvelteKit nog 10 keer minder documentatie te vinden is dan over Svelte zelf. Uiteindelijk is het gelukt! 
 
 Wat ik wel erg grappig vind is dat ik tijdens het uren vastlopen wel merkte dat ik andere dingen steeds beter ging begrijpen. Ik las enorm veel documentatie in de hoop iets te vinden dat ik kon gebruiken, helaas ter vergeefs maar ik heb wel veel geleerd.
-
+<br>
 
 
 ## Week 3
@@ -87,6 +88,7 @@ Wat ik wel erg grappig vind is dat ik tijdens het uren vastlopen wel merkte dat 
 Natuurlijk begint de week weer met de wekelijkse meeting op maandag-ochtend. In deze meeting laten we het gemaakte werk van afgelopen week zien. De opdrachtgevers hadden geen idee wat ze zagen. We hebben een app gemaakt die offline kan?!?!?! Leuk om te zien dat we met zo’n feature iemand helemaal blij kunnen maken. 
 
 ![foto-offline](https://user-images.githubusercontent.com/55760122/122030949-8566dc80-cdce-11eb-9311-bb760dac46ee.png)
+<br>
 
 Ook vonden ze het leuk om te zien dat je op dit moment de flow goed kon testen. Het waren geen losse pagina’s meer, het werd een echt werkende app. 
 
@@ -96,17 +98,20 @@ Wel hadden we nog een aantal vragen. Zo hebben we een vraag gesteld over de aang
 
 ### Mijn bijdragen
 Deze week was ik een stuk productiever dan vorige week. In plaats van meerdere dagen bezig zijn met 1 story heb ik deze week 6 taken op mijn naam staan. Dit werkt naar mijn mening fijner. 
+<br>
 
 **Homepage** <br>
 In ons gesprek van maandag gaven ze aan dat er ook een home pagina moest komen. Dit zou een pagina moeten worden waarin een aantal spellen aantrekkelijk aangeboden worden. Bijvoorbeeld de nieuwste spellen, favoriete spellen, 1 (door hun gekozen) uitgelicht spel, enz. Hier heb ik een ontwerp voor gemaakt en deze omgezet in een prototype.
 
 ![home-screen](https://user-images.githubusercontent.com/55760122/122030992-8ef04480-cdce-11eb-9ebd-cec6beb7fbd8.png)
+<br>
 
 **Filters**<br>
 We hebben besloten dat hete handig is om de gebruiker een keuze te geven om alle geselecteerde filters in 1 keer uit te zetten. Ik heb ervoor gekozen dit te doen d.m.v. een icon die alle resultaten weer laat zien. 
 Ook vinden wij het niet heel duidelijk aangegeven wanneer er een filter geselecteerd is. Zo heb ik dit opgelost met een extra knop die duidelijkheid geeft en waarmee je met 1 klik op de knop de filter kan uitschakelen. 
 
 ![filter](https://user-images.githubusercontent.com/55760122/122031044-9b749d00-cdce-11eb-8c90-27dd3a8f84b2.png)
+<br>
 
 **Detail pagina** <br>
 Jochem en ik zijn deze week ook druk bezig geweest met het maken van nieuwe designs. Zo is bijvoorbeeld zelfs onze hele huisstijl aangepast. Ok hebben we de detail-pagina maar eens onder handen genomen. In het begin van het project hebben we al de informatie netjes neergezet maar nooit meer naar gekeken. De pagina is nu een stuk gebruiksvriendelijker en duidelijker.
@@ -115,6 +120,7 @@ Jochem en ik zijn deze week ook druk bezig geweest met het maken van nieuwe desi
 
 <img width="368" alt="detail-2" src="https://user-images.githubusercontent.com/55760122/122031163-bc3cf280-cdce-11eb-9d90-faf0107b6e01.png">
 
+<br>
 **Zelfreflectie** <br>
 Vorige week had ik nog redelijk veel struggles met Svelte. Deze week merkte ik dat veel van deze onduidelijkheden wegvielen. Dit stimuleert je ook om weer nieuwe dingen te leren en meer issues op te pakken. Wanneer ik aan bepaalde issues begin weet ik soms eigenlijk niet hoe ik dit ga doen. Deze week heb ik geprobeerd een lijstje te maken met alle stappen die ik moet voldoen om de story op done te krijgen. Dit werkte erg goed voor mij. Hierdoor weet ik wat ik aan het doen ben, probeer ik niet gelijk meer voor elkaar te krijgen en hou ik overzicht over mijn progressie.
 
@@ -134,18 +140,20 @@ We hebben deze meeting duidelijk gemaakt dat dit nog geen werkende app is. Er mo
 ### Mijn bijdragen
 Deze week heb ik qua stories iets minder gedaan dan normaal. Deze week heb ik veel bugs en styling fixes opgepakt. Onze app werd steeds mooier maar toch miste er iets… Een logo! Ik ben deze week dus druk bezig geweest om een logo te ontwerpen. De opdrachtgevers waren enorm blij met het logo. 
 
-
-![logo-512](https://user-images.githubusercontent.com/55760122/122031411-f9a18000-cdce-11eb-8687-19ae256c220e.png)
+<img width="250" alt="Logo" src="https://user-images.githubusercontent.com/55760122/122031411-f9a18000-cdce-11eb-8687-19ae256c220e.png">
+<br>
 
 **Zoekbalk** <br>
 Naast een hele mooie filterfunctie heb ik deze week ook een zoekveld ingebouwd. Hiermee zou je de naam van een spel kunnen invoeren en deze als resultaat krijgen. Ik vond het een hele leuke task. Door Svelte was het even uitzoeken maar uiteindelijk viel het reuze mee hoe lastig het was.
 
 <img width="372" alt="zoek" src="https://user-images.githubusercontent.com/55760122/122031244-d1198600-cdce-11eb-8edd-df4d1a1e0d15.png">
+<br>
 
 **PWA** <br>
 Verder heb ik deze week gewerkt aan het PWA gedeelte. Door bepaalde settings kun jij er voor zorgen dat jouw PWA net als een native app overkomt. Dit heb ik gedaan met behulp van app icons, splash-screens, de browser balk weghalen op telefoons, etc.
 
 <img width="372" alt="splash-screen" src="https://user-images.githubusercontent.com/55760122/122031505-0f16aa00-cdcf-11eb-852c-5f5225e48924.png">
+<br>
 
 
 Ook heb ik deze week veel aan mijn Weekly nerd verslagen gezeten. Deze had ik al voor een groot gedeelte af maar nog niet helemaal.
