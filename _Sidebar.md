@@ -6,7 +6,7 @@
 
 - [Jochem](jochem_home)
 - [Roy](roy_home)
-- [Sjoerd](sjoerd_home)
+- [Sjoerd](Product-biografie-van-Sjoerd.)
 - [Thijs](thijs_home)
 
 # Others
