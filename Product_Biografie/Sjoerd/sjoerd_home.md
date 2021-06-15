@@ -40,6 +40,8 @@ We hebben gekozen om te werken met een relatief nieuw framework, Svelte / Svelte
 
 ![1200px-Svelte_Logo svg](https://user-images.githubusercontent.com/55760122/122030834-66684a80-cdce-11eb-8a97-661d1e4031eb.png)
 
+<img width="368" alt="Svelte Logo" src="https://user-images.githubusercontent.com/55760122/122030834-66684a80-cdce-11eb-8a97-661d1e4031eb.png">
+
 
 ### Mijn bijdrage
 Deze week hebben we veel besproken. Jochem en Thijs zijn meer bezig geweest met het opzetten van het project. Omdat Roy en ik eigenlijk nog maar weinig ervaring hebben met frameworks hebben wij ervoor gekozen de Svelte Tutorial die doen. Deze tutorial is van Svelte zelf en hierin worden veel uitleg en voorbeelden gegeven. Natuurlij is dit niet het enige… Ik heb twee stories opgepakt:
@@ -142,7 +144,8 @@ Naast een hele mooie filterfunctie heb ik deze week ook een zoekveld ingebouwd. 
 **PWA** <br>
 Verder heb ik deze week gewerkt aan het PWA gedeelte. Door bepaalde settings kun jij er voor zorgen dat jouw PWA net als een native app overkomt. Dit heb ik gedaan met behulp van app icons, splash-screens, de browser balk weghalen op telefoons, etc.
 
-![splash-screen](https://user-images.githubusercontent.com/55760122/122031505-0f16aa00-cdcf-11eb-852c-5f5225e48924.png)
+<img width="372" alt="splash-screen" src="https://user-images.githubusercontent.com/55760122/122031505-0f16aa00-cdcf-11eb-852c-5f5225e48924.png">
+
 
 Ook heb ik deze week veel aan mijn Weekly nerd verslagen gezeten. Deze had ik al voor een groot gedeelte af maar nog niet helemaal.
 
