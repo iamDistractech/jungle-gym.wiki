@@ -4,22 +4,22 @@
 
 **Week 1**
 - Meeting met klant
-- Mijn bijdrage
+- Mijn bijdragen
 - Zelfreflectie 
 
 **Week 2**
 - Meeting met klant
-- Mijn bijdrage
+- Mijn bijdragen
 - Zelfreflectie 
 
 **Week 3**
 - Meeting met klant
-- Mijn bijdrage
+- Mijn bijdragen
 - Zelfreflectie 
 
 **Week 4**
 - Meeting met klant
-- Mijn bijdrage
+- Mijn bijdragen
 - Zelfreflectie 
 
 
@@ -32,7 +32,7 @@ Na gezellig praten zijn we overgegaan op de orde van de dag, het project. Natuur
 
 Beide partijen zijn enthousiast en hebben zin om te beginnen!
 
-### Team bijdrage
+### Team bijdragen
 Deze eerste week hebben we veel knopen doorgehakt. We hebben beslissingen gemaakt over de manier van werken, technische aspecten en design. We zijn tot de conclusie gekomen scrum te gebruiken. Dit betekend dat we in sprints van 1 week gaan werken. Elke week leveren we een deel van het eindproduct op. Welk deel dit is, overleggen we met onze opdrachtgever. 
 
 We hebben gekozen om te werken met een relatief nieuw framework, Svelte / SvelteKit. Dit is een compiler waarmee je “gemakkelijk” single page applications kan maken. SvelteKit zorgt ervoor dat er een ingebouwde functionaliteit zit voor PWA. Dit komt goed van pas in ons project.
@@ -40,7 +40,7 @@ We hebben gekozen om te werken met een relatief nieuw framework, Svelte / Svelte
 <img width="260" alt="Svelte Logo" src="https://user-images.githubusercontent.com/55760122/122030834-66684a80-cdce-11eb-8a97-661d1e4031eb.png">
 
 
-### Mijn bijdrage
+### Mijn bijdragen
 Deze week hebben we veel besproken. Jochem en Thijs zijn meer bezig geweest met het opzetten van het project. Omdat Roy en ik eigenlijk nog maar weinig ervaring hebben met frameworks hebben wij ervoor gekozen de Svelte Tutorial die doen. Deze tutorial is van Svelte zelf en hierin worden veel uitleg en voorbeelden gegeven. Natuurlij is dit niet het enige… Ik heb twee stories opgepakt:
 
 Als gebruiker wil ik kunnen kiezen uit een lijst met spellen
@@ -60,14 +60,18 @@ Na een goede eerste week hebben we opnieuw een meeting met de opdrachtgevers. Di
 
 Tijdens het testen schrokken ze eigenlijk een beetje. Dit kwam omdat ze niet verwacht hadden dat wij dit al in 1 week neergezet zouden hebben. Ze waren aangenaam verast over het uiterlijk, de gebruiksvriendelijkheid en de filter functionaliteit. 
 
+![first-design](https://user-images.githubusercontent.com/55760122/122032452-ed69f280-cdcf-11eb-9762-4da19cb30275.png)
+
 Na het testen hebben we gekeken wat wij aankomende week gaan opleveren. Toen legde ik uit over het offline(PWA) gedeelte en toen viel hun mond letterlijk open. Ze hadden hier nog nooit van gehoord en hadden geen idee dat dit enigszins mogelijk was, leuk om de reacties te zien. 
 
 
 
-### Mijn bijdrage
+### Mijn bijdragen
 Deze week heb ik veel gewerkt aan het offline gedeelte. Allereerst heb ik een manifest en serviceworker opgezet. Doormiddel van de serviceworker heb ik alle svelte components opgeslagen in een statische cache en alle nieuwe request opgeslagen in een dynamische cache. Op dit moment cached hij dus alles. Hierna is Thijs hieraan verder gegaan en heeft ervoor gezorgd dat de pagina’s pas ge-cached worden wanneer de gebruiker op een bepaalde knop klikt.
 
 Ook heb ik aan de filterfunctie gewerkt. We hebben tijdens ons gesprek met de opdrachtgever wat feedback gekregen over bepaalde punten. 
+
+![first-filter](https://user-images.githubusercontent.com/55760122/122032646-20ac8180-cdd0-11eb-86a2-9938b208e3c0.png)
 
 
 ### Zelfreflectie 
@@ -90,7 +94,7 @@ Wel hadden we nog een aantal vragen. Zo hebben we een vraag gesteld over de aang
 
 
 
-### Mijn bijdrage
+### Mijn bijdragen
 Deze week was ik een stuk productiever dan vorige week. In plaats van meerdere dagen bezig zijn met 1 story heb ik deze week 6 taken op mijn naam staan. Dit werkt naar mijn mening fijner. 
 
 **Homepage** <br>
@@ -127,7 +131,7 @@ Zij merken nu ook steeds meer dat het echt een app aan het worden is. Gelukkig l
 
 We hebben deze meeting duidelijk gemaakt dat dit nog geen werkende app is. Er moet nog doorontwikkeld worden op gebied van beveiliging, servers en hosting. Dit was voor hun bekend maar je zag toch een kleine teleurstelling op de gezichten. 
 
-### Mijn bijdrage
+### Mijn bijdragen
 Deze week heb ik qua stories iets minder gedaan dan normaal. Deze week heb ik veel bugs en styling fixes opgepakt. Onze app werd steeds mooier maar toch miste er iets… Een logo! Ik ben deze week dus druk bezig geweest om een logo te ontwerpen. De opdrachtgevers waren enorm blij met het logo. 
 
 
