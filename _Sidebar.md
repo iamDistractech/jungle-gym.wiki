@@ -4,7 +4,7 @@
 
 # Product Biografie
 
-- [Jochem](jochem_home)
+- [Jochem](https://jochemvogel.gitbook.io/product-biografie-meesterproef/)
 - [Roy](roy_home)
 - [Sjoerd](Product-biografie-van-Sjoerd.)
 - [Thijs](thijs_home)
