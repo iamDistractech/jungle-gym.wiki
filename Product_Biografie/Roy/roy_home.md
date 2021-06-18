@@ -33,7 +33,7 @@ Deze pagina is voor de productbiografie van het project JungleGym. In deze pagin
     - [Vrijdag 11 juni](#vrijdag-11-juni)
   - [Reflectie week 4](#reflectie-week-4)
 - [Week 5](#week-5)
-  - [Project Reflectie](#project-reflectie)
+  <!-- - [Project Reflectie](#project-reflectie)--!>
 
 ## Week 1
 
@@ -628,7 +628,7 @@ In het begin van de week heb ik aardig wat issues kunnen oppakken om stukken van
 
 In deze periode gaan we voornamelijk werken aan de documentatie van het project. Dit gaan we doen in onze [GitBook](https://junglegym.gitbook.io/junglegym-documentation/). Hier gaan we onze design rationale schrijven. Ook zal hier extra informatie over het project te vinden zijn. Op deze manier kunnen we het opleveren aan de opdrachtgever en zullen ze hiermee naar een ander bedrijf kunnen toestappen om dit project productie waardig te maken. 
 
-## Project Reflectie
+<!-- ## Project Reflectie
 
 > De workflow
   > GitHub
@@ -647,5 +647,5 @@ In deze periode gaan we voornamelijk werken aan de documentatie van het project.
 
 > wat heb je geleerd?
 
-> Conclusie
+> Conclusie --!>
 
